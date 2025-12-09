@@ -1,0 +1,3011 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		7DACBDA92EC13E7700C35D4C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7DACBD922EC13E7500C35D4C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7DACBD992EC13E7500C35D4C;
+			remoteInfo = SWIPE;
+		};
+		7DACBDB32EC13E7700C35D4C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7DACBD922EC13E7500C35D4C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7DACBD992EC13E7500C35D4C;
+			remoteInfo = SWIPE;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		7D92E3212ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E3222ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3232ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3242ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3252ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E3272ED2F57E00370CEA /* json.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = json.js; sourceTree = "<group>"; };
+		7D92E3282ED2F57E00370CEA /* raw.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = raw.js; sourceTree = "<group>"; };
+		7D92E3292ED2F57E00370CEA /* text.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = text.js; sourceTree = "<group>"; };
+		7D92E32A2ED2F57E00370CEA /* urlencoded.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = urlencoded.js; sourceTree = "<group>"; };
+		7D92E32C2ED2F57E00370CEA /* read.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = read.js; sourceTree = "<group>"; };
+		7D92E32D2ED2F57E00370CEA /* utils.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = utils.js; sourceTree = "<group>"; };
+		7D92E32F2ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E3302ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3312ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3322ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3332ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E3352ED2F57E00370CEA /* History.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = History.md; sourceTree = "<group>"; };
+		7D92E3362ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3372ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3382ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3392ED2F57E00370CEA /* Readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Readme.md; sourceTree = "<group>"; };
+		7D92E33B2ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E33D2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E33F2ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E3402ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E3412ED2F57E00370CEA /* actualApply.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = actualApply.js; sourceTree = "<group>"; };
+		7D92E3422ED2F57E00370CEA /* actualApply.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = actualApply.d.ts; sourceTree = "<group>"; };
+		7D92E3432ED2F57E00370CEA /* applyBind.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = applyBind.js; sourceTree = "<group>"; };
+		7D92E3442ED2F57E00370CEA /* applyBind.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = applyBind.d.ts; sourceTree = "<group>"; };
+		7D92E3452ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E3462ED2F57E00370CEA /* functionApply.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = functionApply.js; sourceTree = "<group>"; };
+		7D92E3472ED2F57E00370CEA /* functionApply.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = functionApply.d.ts; sourceTree = "<group>"; };
+		7D92E3482ED2F57E00370CEA /* functionCall.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = functionCall.js; sourceTree = "<group>"; };
+		7D92E3492ED2F57E00370CEA /* functionCall.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = functionCall.d.ts; sourceTree = "<group>"; };
+		7D92E34A2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E34B2ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E34C2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E34D2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E34E2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E34F2ED2F57E00370CEA /* reflectApply.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = reflectApply.js; sourceTree = "<group>"; };
+		7D92E3502ED2F57E00370CEA /* reflectApply.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = reflectApply.d.ts; sourceTree = "<group>"; };
+		7D92E3512ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E3532ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E3552ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3572ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E3582ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E3592ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E35A2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E35B2ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E35C2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E35D2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E35E2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E35F2ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E3612ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E3622ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3632ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3642ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3652ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E3672ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E3682ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3692ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E36A2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E36B2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E36D2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E36E2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E36F2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3702ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E3712ED2F57E00370CEA /* SECURITY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = SECURITY.md; sourceTree = "<group>"; };
+		7D92E3732ED2F57E00370CEA /* History.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = History.md; sourceTree = "<group>"; };
+		7D92E3742ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3752ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3762ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3772ED2F57E00370CEA /* Readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Readme.md; sourceTree = "<group>"; };
+		7D92E3792ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E37B2ED2F57E00370CEA /* CONTRIBUTING.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CONTRIBUTING.md; sourceTree = "<group>"; };
+		7D92E37C2ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E37D2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E37E2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E37F2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E3812ED2F57E00370CEA /* browser.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = browser.js; sourceTree = "<group>"; };
+		7D92E3822ED2F57E00370CEA /* common.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = common.js; sourceTree = "<group>"; };
+		7D92E3832ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3842ED2F57E00370CEA /* node.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = node.js; sourceTree = "<group>"; };
+		7D92E3862ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3872ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3882ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E38A2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E38D2ED2F57E00370CEA /* History.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = History.md; sourceTree = "<group>"; };
+		7D92E38E2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E38F2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3902ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3912ED2F57E00370CEA /* Readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Readme.md; sourceTree = "<group>"; };
+		7D92E3932ED2F57E00370CEA /* cli-options.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "cli-options.js"; sourceTree = "<group>"; };
+		7D92E3942ED2F57E00370CEA /* env-options.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "env-options.js"; sourceTree = "<group>"; };
+		7D92E3952ED2F57E00370CEA /* main.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = main.js; sourceTree = "<group>"; };
+		7D92E3962ED2F57E00370CEA /* main.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = main.d.ts; sourceTree = "<group>"; };
+		7D92E3982ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E3992ED2F57E00370CEA /* config.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = config.js; sourceTree = "<group>"; };
+		7D92E39A2ED2F57E00370CEA /* config.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = config.d.ts; sourceTree = "<group>"; };
+		7D92E39B2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E39C2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E39D2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E39E2ED2F57E00370CEA /* README-es.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "README-es.md"; sourceTree = "<group>"; };
+		7D92E39F2ED2F57E00370CEA /* SECURITY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = SECURITY.md; sourceTree = "<group>"; };
+		7D92E3A12ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E3A32ED2F57E00370CEA /* get.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = get.js; sourceTree = "<group>"; };
+		7D92E3A42ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3A52ED2F57E00370CEA /* set.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = set.js; sourceTree = "<group>"; };
+		7D92E3A72ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E3A82ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E3A92ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E3AA2ED2F57E00370CEA /* get.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = get.js; sourceTree = "<group>"; };
+		7D92E3AB2ED2F57E00370CEA /* get.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = get.d.ts; sourceTree = "<group>"; };
+		7D92E3AC2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3AD2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3AE2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E3AF2ED2F57E00370CEA /* set.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = set.js; sourceTree = "<group>"; };
+		7D92E3B02ED2F57E00370CEA /* set.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = set.d.ts; sourceTree = "<group>"; };
+		7D92E3B12ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E3B32ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3B42ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3B52ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3B62ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E3B82ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3B92ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3BA2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3BB2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E3BD2ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E3BF2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3C12ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E3C22ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E3C32ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E3C42ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3C52ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E3C62ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3C72ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3C82ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E3C92ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E3CB2ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E3CD2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3CF2ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E3D02ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E3D12ED2F57E00370CEA /* eval.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = eval.js; sourceTree = "<group>"; };
+		7D92E3D22ED2F57E00370CEA /* eval.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = eval.d.ts; sourceTree = "<group>"; };
+		7D92E3D32ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3D42ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E3D52ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3D62ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3D72ED2F57E00370CEA /* range.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = range.js; sourceTree = "<group>"; };
+		7D92E3D82ED2F57E00370CEA /* range.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = range.d.ts; sourceTree = "<group>"; };
+		7D92E3D92ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E3DA2ED2F57E00370CEA /* ref.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = ref.js; sourceTree = "<group>"; };
+		7D92E3DB2ED2F57E00370CEA /* ref.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = ref.d.ts; sourceTree = "<group>"; };
+		7D92E3DC2ED2F57E00370CEA /* syntax.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = syntax.js; sourceTree = "<group>"; };
+		7D92E3DD2ED2F57E00370CEA /* syntax.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = syntax.d.ts; sourceTree = "<group>"; };
+		7D92E3DE2ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E3DF2ED2F57E00370CEA /* type.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = type.js; sourceTree = "<group>"; };
+		7D92E3E02ED2F57E00370CEA /* type.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = type.d.ts; sourceTree = "<group>"; };
+		7D92E3E12ED2F57E00370CEA /* uri.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = uri.js; sourceTree = "<group>"; };
+		7D92E3E22ED2F57E00370CEA /* uri.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = uri.d.ts; sourceTree = "<group>"; };
+		7D92E3E42ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E3E62ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3E82ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E3E92ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E3EA2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3EB2ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E3EC2ED2F57E00370CEA /* isObject.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = isObject.js; sourceTree = "<group>"; };
+		7D92E3ED2ED2F57E00370CEA /* isObject.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = isObject.d.ts; sourceTree = "<group>"; };
+		7D92E3EE2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3EF2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3F02ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E3F12ED2F57E00370CEA /* RequireObjectCoercible.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = RequireObjectCoercible.js; sourceTree = "<group>"; };
+		7D92E3F22ED2F57E00370CEA /* RequireObjectCoercible.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = RequireObjectCoercible.d.ts; sourceTree = "<group>"; };
+		7D92E3F32ED2F57E00370CEA /* ToObject.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = ToObject.js; sourceTree = "<group>"; };
+		7D92E3F42ED2F57E00370CEA /* ToObject.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = ToObject.d.ts; sourceTree = "<group>"; };
+		7D92E3F52ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E3F72ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3F82ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3F92ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E3FA2ED2F57E00370CEA /* Readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Readme.md; sourceTree = "<group>"; };
+		7D92E3FC2ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E3FD2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E3FE2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E3FF2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E4002ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E4022ED2F57E00370CEA /* application.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = application.js; sourceTree = "<group>"; };
+		7D92E4032ED2F57E00370CEA /* express.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = express.js; sourceTree = "<group>"; };
+		7D92E4042ED2F57E00370CEA /* request.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = request.js; sourceTree = "<group>"; };
+		7D92E4052ED2F57E00370CEA /* response.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = response.js; sourceTree = "<group>"; };
+		7D92E4062ED2F57E00370CEA /* utils.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = utils.js; sourceTree = "<group>"; };
+		7D92E4072ED2F57E00370CEA /* view.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = view.js; sourceTree = "<group>"; };
+		7D92E4092ED2F57E00370CEA /* History.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = History.md; sourceTree = "<group>"; };
+		7D92E40A2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E40B2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E40C2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E40D2ED2F57E00370CEA /* Readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Readme.md; sourceTree = "<group>"; };
+		7D92E40F2ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E4102ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4112ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E4122ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E4132ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E4152ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E4162ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4172ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E4182ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E4192ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E41B2ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E41C2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E41D2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E41E2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E41F2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E4212ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E4222ED2F57E00370CEA /* SECURITY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = SECURITY.md; sourceTree = "<group>"; };
+		7D92E4242ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E4252ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4272ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E4282ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E4292ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E42A2ED2F57E00370CEA /* implementation.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = implementation.js; sourceTree = "<group>"; };
+		7D92E42B2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E42C2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E42D2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E42E2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E4302ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E4322ED2F57E00370CEA /* GetIntrinsic.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = GetIntrinsic.js; sourceTree = "<group>"; };
+		7D92E4342ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E4352ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E4362ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E4372ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4382ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E4392ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E43A2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E43C2ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E43E2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4402ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E4412ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E4422ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E4432ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4442ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E4452ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E4462ED2F57E00370CEA /* Object.getPrototypeOf.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Object.getPrototypeOf.js; sourceTree = "<group>"; };
+		7D92E4472ED2F57E00370CEA /* Object.getPrototypeOf.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = Object.getPrototypeOf.d.ts; sourceTree = "<group>"; };
+		7D92E4482ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E4492ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E44A2ED2F57E00370CEA /* Reflect.getPrototypeOf.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Reflect.getPrototypeOf.js; sourceTree = "<group>"; };
+		7D92E44B2ED2F57E00370CEA /* Reflect.getPrototypeOf.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = Reflect.getPrototypeOf.d.ts; sourceTree = "<group>"; };
+		7D92E44C2ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E44E2ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E4502ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4522ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E4532ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E4542ED2F57E00370CEA /* gOPD.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = gOPD.js; sourceTree = "<group>"; };
+		7D92E4552ED2F57E00370CEA /* gOPD.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = gOPD.d.ts; sourceTree = "<group>"; };
+		7D92E4562ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4572ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E4582ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E4592ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E45A2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E45B2ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E45D2ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E45F2ED2F57E00370CEA /* core-js.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "core-js.js"; sourceTree = "<group>"; };
+		7D92E4602ED2F57E00370CEA /* get-own-property-symbols.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "get-own-property-symbols.js"; sourceTree = "<group>"; };
+		7D92E4622ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4632ED2F57E00370CEA /* tests.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = tests.js; sourceTree = "<group>"; };
+		7D92E4652ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E4662ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E4672ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E4682ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4692ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E46A2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E46B2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E46C2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E46D2ED2F57E00370CEA /* shams.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = shams.js; sourceTree = "<group>"; };
+		7D92E46E2ED2F57E00370CEA /* shams.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = shams.d.ts; sourceTree = "<group>"; };
+		7D92E46F2ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E4712ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E4732ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E4742ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E4752ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E4762ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4772ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E4782ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E4792ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E47A2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E47B2ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E47D2ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E47E2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E47F2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E4802ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E4812ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E4832ED2F57E00370CEA /* dependabot.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = dependabot.yml; sourceTree = "<group>"; };
+		7D92E4852ED2F57E00370CEA /* codeStyleConfig.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = codeStyleConfig.xml; sourceTree = "<group>"; };
+		7D92E4862ED2F57E00370CEA /* Project.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Project.xml; sourceTree = "<group>"; };
+		7D92E4882ED2F57E00370CEA /* Project_Default.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Project_Default.xml; sourceTree = "<group>"; };
+		7D92E48A2ED2F57E00370CEA /* iconv-lite.iml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = "iconv-lite.iml"; sourceTree = "<group>"; };
+		7D92E48B2ED2F57E00370CEA /* modules.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = modules.xml; sourceTree = "<group>"; };
+		7D92E48C2ED2F57E00370CEA /* vcs.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = vcs.xml; sourceTree = "<group>"; };
+		7D92E48E2ED2F57E00370CEA /* big5-added.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "big5-added.json"; sourceTree = "<group>"; };
+		7D92E48F2ED2F57E00370CEA /* cp936.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = cp936.json; sourceTree = "<group>"; };
+		7D92E4902ED2F57E00370CEA /* cp949.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = cp949.json; sourceTree = "<group>"; };
+		7D92E4912ED2F57E00370CEA /* cp950.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = cp950.json; sourceTree = "<group>"; };
+		7D92E4922ED2F57E00370CEA /* eucjp.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = eucjp.json; sourceTree = "<group>"; };
+		7D92E4932ED2F57E00370CEA /* gb18030-ranges.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "gb18030-ranges.json"; sourceTree = "<group>"; };
+		7D92E4942ED2F57E00370CEA /* gbk-added.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "gbk-added.json"; sourceTree = "<group>"; };
+		7D92E4952ED2F57E00370CEA /* shiftjis.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = shiftjis.json; sourceTree = "<group>"; };
+		7D92E4972ED2F57E00370CEA /* dbcs-codec.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "dbcs-codec.js"; sourceTree = "<group>"; };
+		7D92E4982ED2F57E00370CEA /* dbcs-data.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "dbcs-data.js"; sourceTree = "<group>"; };
+		7D92E4992ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E49A2ED2F57E00370CEA /* internal.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = internal.js; sourceTree = "<group>"; };
+		7D92E49B2ED2F57E00370CEA /* sbcs-codec.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "sbcs-codec.js"; sourceTree = "<group>"; };
+		7D92E49C2ED2F57E00370CEA /* sbcs-data.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "sbcs-data.js"; sourceTree = "<group>"; };
+		7D92E49D2ED2F57E00370CEA /* sbcs-data-generated.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "sbcs-data-generated.js"; sourceTree = "<group>"; };
+		7D92E49E2ED2F57E00370CEA /* utf7.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = utf7.js; sourceTree = "<group>"; };
+		7D92E49F2ED2F57E00370CEA /* utf16.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = utf16.js; sourceTree = "<group>"; };
+		7D92E4A02ED2F57E00370CEA /* utf32.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = utf32.js; sourceTree = "<group>"; };
+		7D92E4A22ED2F57E00370CEA /* bom-handling.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "bom-handling.js"; sourceTree = "<group>"; };
+		7D92E4A32ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4A42ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E4A52ED2F57E00370CEA /* streams.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = streams.js; sourceTree = "<group>"; };
+		7D92E4A72ED2F57E00370CEA /* Changelog.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Changelog.md; sourceTree = "<group>"; };
+		7D92E4A82ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E4A92ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E4AA2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E4AC2ED2F57E00370CEA /* inherits.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = inherits.js; sourceTree = "<group>"; };
+		7D92E4AD2ED2F57E00370CEA /* inherits_browser.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = inherits_browser.js; sourceTree = "<group>"; };
+		7D92E4AE2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E4AF2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E4B02ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E4B22ED2F57E00370CEA /* ipaddr.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = ipaddr.js; sourceTree = "<group>"; };
+		7D92E4B32ED2F57E00370CEA /* ipaddr.js.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = ipaddr.js.d.ts; sourceTree = "<group>"; };
+		7D92E4B52ED2F57E00370CEA /* ipaddr.min.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = ipaddr.min.js; sourceTree = "<group>"; };
+		7D92E4B62ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E4B72ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E4B82ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E4BA2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4BB2ED2F57E00370CEA /* index.mjs */ = {isa = PBXFileReference; lastKnownFileType = text; path = index.mjs; sourceTree = "<group>"; };
+		7D92E4BC2ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E4BD2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E4BE2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E4BF2ED2F57E00370CEA /* readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = readme.md; sourceTree = "<group>"; };
+		7D92E4C12ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E4C32ED2F57E00370CEA /* maxArrayLength.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = maxArrayLength.js; sourceTree = "<group>"; };
+		7D92E4C42ED2F57E00370CEA /* maxArrayLength.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = maxArrayLength.d.ts; sourceTree = "<group>"; };
+		7D92E4C52ED2F57E00370CEA /* maxSafeInteger.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = maxSafeInteger.js; sourceTree = "<group>"; };
+		7D92E4C62ED2F57E00370CEA /* maxSafeInteger.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = maxSafeInteger.d.ts; sourceTree = "<group>"; };
+		7D92E4C72ED2F57E00370CEA /* maxValue.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = maxValue.js; sourceTree = "<group>"; };
+		7D92E4C82ED2F57E00370CEA /* maxValue.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = maxValue.d.ts; sourceTree = "<group>"; };
+		7D92E4CA2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4CC2ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E4CD2ED2F57E00370CEA /* abs.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = abs.js; sourceTree = "<group>"; };
+		7D92E4CE2ED2F57E00370CEA /* abs.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = abs.d.ts; sourceTree = "<group>"; };
+		7D92E4CF2ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E4D02ED2F57E00370CEA /* floor.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = floor.js; sourceTree = "<group>"; };
+		7D92E4D12ED2F57E00370CEA /* floor.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = floor.d.ts; sourceTree = "<group>"; };
+		7D92E4D22ED2F57E00370CEA /* isFinite.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = isFinite.js; sourceTree = "<group>"; };
+		7D92E4D32ED2F57E00370CEA /* isFinite.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = isFinite.d.ts; sourceTree = "<group>"; };
+		7D92E4D42ED2F57E00370CEA /* isInteger.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = isInteger.js; sourceTree = "<group>"; };
+		7D92E4D52ED2F57E00370CEA /* isInteger.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = isInteger.d.ts; sourceTree = "<group>"; };
+		7D92E4D62ED2F57E00370CEA /* isNaN.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = isNaN.js; sourceTree = "<group>"; };
+		7D92E4D72ED2F57E00370CEA /* isNaN.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = isNaN.d.ts; sourceTree = "<group>"; };
+		7D92E4D82ED2F57E00370CEA /* isNegativeZero.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = isNegativeZero.js; sourceTree = "<group>"; };
+		7D92E4D92ED2F57E00370CEA /* isNegativeZero.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = isNegativeZero.d.ts; sourceTree = "<group>"; };
+		7D92E4DA2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E4DB2ED2F57E00370CEA /* max.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = max.js; sourceTree = "<group>"; };
+		7D92E4DC2ED2F57E00370CEA /* max.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = max.d.ts; sourceTree = "<group>"; };
+		7D92E4DD2ED2F57E00370CEA /* min.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = min.js; sourceTree = "<group>"; };
+		7D92E4DE2ED2F57E00370CEA /* min.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = min.d.ts; sourceTree = "<group>"; };
+		7D92E4DF2ED2F57E00370CEA /* mod.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = mod.js; sourceTree = "<group>"; };
+		7D92E4E02ED2F57E00370CEA /* mod.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = mod.d.ts; sourceTree = "<group>"; };
+		7D92E4E12ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E4E22ED2F57E00370CEA /* pow.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = pow.js; sourceTree = "<group>"; };
+		7D92E4E32ED2F57E00370CEA /* pow.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = pow.d.ts; sourceTree = "<group>"; };
+		7D92E4E42ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E4E52ED2F57E00370CEA /* round.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = round.js; sourceTree = "<group>"; };
+		7D92E4E62ED2F57E00370CEA /* round.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = round.d.ts; sourceTree = "<group>"; };
+		7D92E4E72ED2F57E00370CEA /* sign.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = sign.js; sourceTree = "<group>"; };
+		7D92E4E82ED2F57E00370CEA /* sign.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = sign.d.ts; sourceTree = "<group>"; };
+		7D92E4E92ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E4EB2ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E4EC2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4ED2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E4EE2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E4EF2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E4F12ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4F22ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E4F32ED2F57E00370CEA /* license */ = {isa = PBXFileReference; lastKnownFileType = text; path = license; sourceTree = "<group>"; };
+		7D92E4F42ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E4F52ED2F57E00370CEA /* readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = readme.md; sourceTree = "<group>"; };
+		7D92E4F72ED2F57E00370CEA /* db.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = db.json; sourceTree = "<group>"; };
+		7D92E4F82ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E4F92ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E4FA2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E4FB2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E4FC2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E4FE2ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E4FF2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5002ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E5012ED2F57E00370CEA /* mimeScore.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = mimeScore.js; sourceTree = "<group>"; };
+		7D92E5022ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5032ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E5052ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5062ED2F57E00370CEA /* license.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = license.md; sourceTree = "<group>"; };
+		7D92E5072ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5082ED2F57E00370CEA /* readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = readme.md; sourceTree = "<group>"; };
+		7D92E50A2ED2F57E00370CEA /* charset.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = charset.js; sourceTree = "<group>"; };
+		7D92E50B2ED2F57E00370CEA /* encoding.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = encoding.js; sourceTree = "<group>"; };
+		7D92E50C2ED2F57E00370CEA /* language.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = language.js; sourceTree = "<group>"; };
+		7D92E50D2ED2F57E00370CEA /* mediaType.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = mediaType.js; sourceTree = "<group>"; };
+		7D92E50F2ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E5102ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5112ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E5122ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5132ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E5152ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5162ED2F57E00370CEA /* license */ = {isa = PBXFileReference; lastKnownFileType = text; path = license; sourceTree = "<group>"; };
+		7D92E5172ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5182ED2F57E00370CEA /* readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = readme.md; sourceTree = "<group>"; };
+		7D92E51A2ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E51C2ED2F57E00370CEA /* all.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = all.js; sourceTree = "<group>"; };
+		7D92E51D2ED2F57E00370CEA /* circular.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = circular.js; sourceTree = "<group>"; };
+		7D92E51E2ED2F57E00370CEA /* fn.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = fn.js; sourceTree = "<group>"; };
+		7D92E51F2ED2F57E00370CEA /* inspect.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = inspect.js; sourceTree = "<group>"; };
+		7D92E5212ED2F57E00370CEA /* dom.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = dom.js; sourceTree = "<group>"; };
+		7D92E5232ED2F57E00370CEA /* bigint.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = bigint.js; sourceTree = "<group>"; };
+		7D92E5242ED2F57E00370CEA /* circular.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = circular.js; sourceTree = "<group>"; };
+		7D92E5252ED2F57E00370CEA /* deep.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = deep.js; sourceTree = "<group>"; };
+		7D92E5262ED2F57E00370CEA /* element.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = element.js; sourceTree = "<group>"; };
+		7D92E5272ED2F57E00370CEA /* err.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = err.js; sourceTree = "<group>"; };
+		7D92E5282ED2F57E00370CEA /* fakes.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = fakes.js; sourceTree = "<group>"; };
+		7D92E5292ED2F57E00370CEA /* fn.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = fn.js; sourceTree = "<group>"; };
+		7D92E52A2ED2F57E00370CEA /* global.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = global.js; sourceTree = "<group>"; };
+		7D92E52B2ED2F57E00370CEA /* has.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = has.js; sourceTree = "<group>"; };
+		7D92E52C2ED2F57E00370CEA /* holes.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = holes.js; sourceTree = "<group>"; };
+		7D92E52D2ED2F57E00370CEA /* indent-option.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "indent-option.js"; sourceTree = "<group>"; };
+		7D92E52E2ED2F57E00370CEA /* inspect.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = inspect.js; sourceTree = "<group>"; };
+		7D92E52F2ED2F57E00370CEA /* lowbyte.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = lowbyte.js; sourceTree = "<group>"; };
+		7D92E5302ED2F57E00370CEA /* number.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = number.js; sourceTree = "<group>"; };
+		7D92E5312ED2F57E00370CEA /* quoteStyle.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = quoteStyle.js; sourceTree = "<group>"; };
+		7D92E5322ED2F57E00370CEA /* toStringTag.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = toStringTag.js; sourceTree = "<group>"; };
+		7D92E5332ED2F57E00370CEA /* undef.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = undef.js; sourceTree = "<group>"; };
+		7D92E5342ED2F57E00370CEA /* values.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = values.js; sourceTree = "<group>"; };
+		7D92E5362ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E5372ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E5382ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E5392ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E53A2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E53B2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E53C2ED2F57E00370CEA /* package-support.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "package-support.json"; sourceTree = "<group>"; };
+		7D92E53D2ED2F57E00370CEA /* readme.markdown */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = readme.markdown; sourceTree = "<group>"; };
+		7D92E53E2ED2F57E00370CEA /* test-core-js.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "test-core-js.js"; sourceTree = "<group>"; };
+		7D92E53F2ED2F57E00370CEA /* util.inspect.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = util.inspect.js; sourceTree = "<group>"; };
+		7D92E5412ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E5422ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5432ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E5442ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5452ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E5472ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E5482ED2F57E00370CEA /* once.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = once.js; sourceTree = "<group>"; };
+		7D92E5492ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E54A2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E54C2ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E54D2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E54E2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E54F2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5502ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E5522ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5532ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E5542ED2F57E00370CEA /* index.js.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = index.js.map; sourceTree = "<group>"; };
+		7D92E5562ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E5572ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5582ED2F57E00370CEA /* Readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Readme.md; sourceTree = "<group>"; };
+		7D92E55A2ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E55B2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E55C2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E55D2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E55E2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E5602ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E5622ED2F57E00370CEA /* qs.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = qs.js; sourceTree = "<group>"; };
+		7D92E5642ED2F57E00370CEA /* formats.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = formats.js; sourceTree = "<group>"; };
+		7D92E5652ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5662ED2F57E00370CEA /* parse.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = parse.js; sourceTree = "<group>"; };
+		7D92E5672ED2F57E00370CEA /* stringify.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = stringify.js; sourceTree = "<group>"; };
+		7D92E5682ED2F57E00370CEA /* utils.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = utils.js; sourceTree = "<group>"; };
+		7D92E56A2ED2F57E00370CEA /* empty-keys-cases.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "empty-keys-cases.js"; sourceTree = "<group>"; };
+		7D92E56B2ED2F57E00370CEA /* parse.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = parse.js; sourceTree = "<group>"; };
+		7D92E56C2ED2F57E00370CEA /* stringify.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = stringify.js; sourceTree = "<group>"; };
+		7D92E56D2ED2F57E00370CEA /* utils.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = utils.js; sourceTree = "<group>"; };
+		7D92E56F2ED2F57E00370CEA /* .editorconfig */ = {isa = PBXFileReference; lastKnownFileType = text; path = .editorconfig; sourceTree = "<group>"; };
+		7D92E5702ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E5712ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E5722ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E5732ED2F57E00370CEA /* LICENSE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = LICENSE.md; sourceTree = "<group>"; };
+		7D92E5742ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5752ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E5772ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E5782ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5792ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E57A2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E57B2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E57D2ED2F57E00370CEA /* big5-added.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "big5-added.json"; sourceTree = "<group>"; };
+		7D92E57E2ED2F57E00370CEA /* cp936.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = cp936.json; sourceTree = "<group>"; };
+		7D92E57F2ED2F57E00370CEA /* cp949.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = cp949.json; sourceTree = "<group>"; };
+		7D92E5802ED2F57E00370CEA /* cp950.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = cp950.json; sourceTree = "<group>"; };
+		7D92E5812ED2F57E00370CEA /* eucjp.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = eucjp.json; sourceTree = "<group>"; };
+		7D92E5822ED2F57E00370CEA /* gb18030-ranges.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "gb18030-ranges.json"; sourceTree = "<group>"; };
+		7D92E5832ED2F57E00370CEA /* gbk-added.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "gbk-added.json"; sourceTree = "<group>"; };
+		7D92E5842ED2F57E00370CEA /* shiftjis.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = shiftjis.json; sourceTree = "<group>"; };
+		7D92E5862ED2F57E00370CEA /* dbcs-codec.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "dbcs-codec.js"; sourceTree = "<group>"; };
+		7D92E5872ED2F57E00370CEA /* dbcs-data.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "dbcs-data.js"; sourceTree = "<group>"; };
+		7D92E5882ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5892ED2F57E00370CEA /* internal.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = internal.js; sourceTree = "<group>"; };
+		7D92E58A2ED2F57E00370CEA /* sbcs-codec.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "sbcs-codec.js"; sourceTree = "<group>"; };
+		7D92E58B2ED2F57E00370CEA /* sbcs-data.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "sbcs-data.js"; sourceTree = "<group>"; };
+		7D92E58C2ED2F57E00370CEA /* sbcs-data-generated.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "sbcs-data-generated.js"; sourceTree = "<group>"; };
+		7D92E58D2ED2F57E00370CEA /* utf7.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = utf7.js; sourceTree = "<group>"; };
+		7D92E58E2ED2F57E00370CEA /* utf16.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = utf16.js; sourceTree = "<group>"; };
+		7D92E58F2ED2F57E00370CEA /* utf32.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = utf32.js; sourceTree = "<group>"; };
+		7D92E5912ED2F57E00370CEA /* merge-exports.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "merge-exports.js"; sourceTree = "<group>"; };
+		7D92E5932ED2F57E00370CEA /* bom-handling.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "bom-handling.js"; sourceTree = "<group>"; };
+		7D92E5942ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5952ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E5962ED2F57E00370CEA /* streams.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = streams.js; sourceTree = "<group>"; };
+		7D92E5982ED2F57E00370CEA /* Changelog.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Changelog.md; sourceTree = "<group>"; };
+		7D92E5992ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E59A2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E59B2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E59E2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E59F2ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E5A02ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E5A12ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5A22ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E5A42ED2F57E00370CEA /* layer.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = layer.js; sourceTree = "<group>"; };
+		7D92E5A52ED2F57E00370CEA /* route.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = route.js; sourceTree = "<group>"; };
+		7D92E5A72ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E5A82ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5A92ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E5AA2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5AB2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E5AD2ED2F57E00370CEA /* dangerous.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = dangerous.js; sourceTree = "<group>"; };
+		7D92E5AE2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E5AF2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5B02ED2F57E00370CEA /* Porting-Buffer.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Porting-Buffer.md"; sourceTree = "<group>"; };
+		7D92E5B12ED2F57E00370CEA /* Readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Readme.md; sourceTree = "<group>"; };
+		7D92E5B22ED2F57E00370CEA /* safer.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = safer.js; sourceTree = "<group>"; };
+		7D92E5B32ED2F57E00370CEA /* tests.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = tests.js; sourceTree = "<group>"; };
+		7D92E5B52ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E5B62ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5B72ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E5B82ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5B92ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E5BB2ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E5BC2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5BD2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E5BE2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5BF2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E5C12ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5C32ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5C42ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E5C52ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E5C62ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5C72ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E5C92ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E5CB2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5CD2ED2F57E00370CEA /* .editorconfig */ = {isa = PBXFileReference; lastKnownFileType = text; path = .editorconfig; sourceTree = "<group>"; };
+		7D92E5CE2ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E5CF2ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E5D02ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E5D12ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5D22ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E5D32ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E5D42ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5D52ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E5D62ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E5D82ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E5DA2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5DC2ED2F57E00370CEA /* .editorconfig */ = {isa = PBXFileReference; lastKnownFileType = text; path = .editorconfig; sourceTree = "<group>"; };
+		7D92E5DD2ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E5DE2ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E5DF2ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E5E02ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5E12ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E5E22ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E5E32ED2F57E00370CEA /* list.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = list.d.ts; sourceTree = "<group>"; };
+		7D92E5E42ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5E52ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E5E62ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E5E82ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E5EA2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5EC2ED2F57E00370CEA /* .editorconfig */ = {isa = PBXFileReference; lastKnownFileType = text; path = .editorconfig; sourceTree = "<group>"; };
+		7D92E5ED2ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E5EE2ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E5EF2ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E5F02ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5F12ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E5F22ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E5F32ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E5F42ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E5F52ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E5F72ED2F57E00370CEA /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		7D92E5F92ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E5FB2ED2F57E00370CEA /* .editorconfig */ = {isa = PBXFileReference; lastKnownFileType = text; path = .editorconfig; sourceTree = "<group>"; };
+		7D92E5FC2ED2F57E00370CEA /* .eslintrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .eslintrc; sourceTree = "<group>"; };
+		7D92E5FD2ED2F57E00370CEA /* .nycrc */ = {isa = PBXFileReference; lastKnownFileType = text; path = .nycrc; sourceTree = "<group>"; };
+		7D92E5FE2ED2F57E00370CEA /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		7D92E5FF2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E6002ED2F57E00370CEA /* index.d.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.d.ts; sourceTree = "<group>"; };
+		7D92E6012ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E6022ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E6032ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E6042ED2F57E00370CEA /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		7D92E6062ED2F57E00370CEA /* codes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = codes.json; sourceTree = "<group>"; };
+		7D92E6072ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E6082ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E6092ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E60A2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E60B2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E60D2ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E60E2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E60F2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E6102ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E6112ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E6132ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E6142ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E6152ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E6162ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E6172ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E6192ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E61A2ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E61B2ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E61C2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E61D2ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E61F2ED2F57E00370CEA /* HISTORY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = HISTORY.md; sourceTree = "<group>"; };
+		7D92E6202ED2F57E00370CEA /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		7D92E6212ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E6222ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E6232ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E6252ED2F57E00370CEA /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		7D92E6262ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E6272ED2F57E00370CEA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7D92E6282ED2F57E00370CEA /* wrappy.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = wrappy.js; sourceTree = "<group>"; };
+		7D92E62A2ED2F57E00370CEA /* .package-lock.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ".package-lock.json"; sourceTree = "<group>"; };
+		7D92E62C2ED2F57E00370CEA /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		7D92E62D2ED2F57E00370CEA /* package-lock.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "package-lock.json"; sourceTree = "<group>"; };
+		7D92E62E2ED2F57E00370CEA /* server.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = server.js; sourceTree = "<group>"; };
+		7DACBD9A2EC13E7500C35D4C /* SWIPE.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SWIPE.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DACBDA82EC13E7700C35D4C /* SWIPETests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SWIPETests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DACBDB22EC13E7700C35D4C /* SWIPEUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SWIPEUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		7D92DDC82ED2EE7A00370CEA /* Exceptions for "SWIPE" folder in "SWIPE" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 7DACBD992EC13E7500C35D4C /* SWIPE */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		7DACBD9C2EC13E7500C35D4C /* SWIPE */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7D92DDC82ED2EE7A00370CEA /* Exceptions for "SWIPE" folder in "SWIPE" target */,
+			);
+			path = SWIPE;
+			sourceTree = "<group>";
+		};
+		7DACBDAB2EC13E7700C35D4C /* SWIPETests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SWIPETests;
+			sourceTree = "<group>";
+		};
+		7DACBDB52EC13E7700C35D4C /* SWIPEUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SWIPEUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7DACBD972EC13E7500C35D4C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DACBDA52EC13E7700C35D4C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DACBDAF2EC13E7700C35D4C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7D92E3262ED2F57E00370CEA /* accepts */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3212ED2F57E00370CEA /* HISTORY.md */,
+				7D92E3222ED2F57E00370CEA /* index.js */,
+				7D92E3232ED2F57E00370CEA /* LICENSE */,
+				7D92E3242ED2F57E00370CEA /* package.json */,
+				7D92E3252ED2F57E00370CEA /* README.md */,
+			);
+			path = accepts;
+			sourceTree = "<group>";
+		};
+		7D92E32B2ED2F57E00370CEA /* types */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3272ED2F57E00370CEA /* json.js */,
+				7D92E3282ED2F57E00370CEA /* raw.js */,
+				7D92E3292ED2F57E00370CEA /* text.js */,
+				7D92E32A2ED2F57E00370CEA /* urlencoded.js */,
+			);
+			path = types;
+			sourceTree = "<group>";
+		};
+		7D92E32E2ED2F57E00370CEA /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E32B2ED2F57E00370CEA /* types */,
+				7D92E32C2ED2F57E00370CEA /* read.js */,
+				7D92E32D2ED2F57E00370CEA /* utils.js */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		7D92E3342ED2F57E00370CEA /* body-parser */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E32E2ED2F57E00370CEA /* lib */,
+				7D92E32F2ED2F57E00370CEA /* HISTORY.md */,
+				7D92E3302ED2F57E00370CEA /* index.js */,
+				7D92E3312ED2F57E00370CEA /* LICENSE */,
+				7D92E3322ED2F57E00370CEA /* package.json */,
+				7D92E3332ED2F57E00370CEA /* README.md */,
+			);
+			path = "body-parser";
+			sourceTree = "<group>";
+		};
+		7D92E33A2ED2F57E00370CEA /* bytes */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3352ED2F57E00370CEA /* History.md */,
+				7D92E3362ED2F57E00370CEA /* index.js */,
+				7D92E3372ED2F57E00370CEA /* LICENSE */,
+				7D92E3382ED2F57E00370CEA /* package.json */,
+				7D92E3392ED2F57E00370CEA /* Readme.md */,
+			);
+			path = bytes;
+			sourceTree = "<group>";
+		};
+		7D92E33C2ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E33B2ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E33E2ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E33D2ED2F57E00370CEA /* index.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E3522ED2F57E00370CEA /* call-bind-apply-helpers */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E33C2ED2F57E00370CEA /* .github */,
+				7D92E33E2ED2F57E00370CEA /* test */,
+				7D92E33F2ED2F57E00370CEA /* .eslintrc */,
+				7D92E3402ED2F57E00370CEA /* .nycrc */,
+				7D92E3412ED2F57E00370CEA /* actualApply.js */,
+				7D92E3422ED2F57E00370CEA /* actualApply.d.ts */,
+				7D92E3432ED2F57E00370CEA /* applyBind.js */,
+				7D92E3442ED2F57E00370CEA /* applyBind.d.ts */,
+				7D92E3452ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E3462ED2F57E00370CEA /* functionApply.js */,
+				7D92E3472ED2F57E00370CEA /* functionApply.d.ts */,
+				7D92E3482ED2F57E00370CEA /* functionCall.js */,
+				7D92E3492ED2F57E00370CEA /* functionCall.d.ts */,
+				7D92E34A2ED2F57E00370CEA /* index.js */,
+				7D92E34B2ED2F57E00370CEA /* index.d.ts */,
+				7D92E34C2ED2F57E00370CEA /* LICENSE */,
+				7D92E34D2ED2F57E00370CEA /* package.json */,
+				7D92E34E2ED2F57E00370CEA /* README.md */,
+				7D92E34F2ED2F57E00370CEA /* reflectApply.js */,
+				7D92E3502ED2F57E00370CEA /* reflectApply.d.ts */,
+				7D92E3512ED2F57E00370CEA /* tsconfig.json */,
+			);
+			path = "call-bind-apply-helpers";
+			sourceTree = "<group>";
+		};
+		7D92E3542ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3532ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E3562ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3552ED2F57E00370CEA /* index.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E3602ED2F57E00370CEA /* call-bound */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3542ED2F57E00370CEA /* .github */,
+				7D92E3562ED2F57E00370CEA /* test */,
+				7D92E3572ED2F57E00370CEA /* .eslintrc */,
+				7D92E3582ED2F57E00370CEA /* .nycrc */,
+				7D92E3592ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E35A2ED2F57E00370CEA /* index.js */,
+				7D92E35B2ED2F57E00370CEA /* index.d.ts */,
+				7D92E35C2ED2F57E00370CEA /* LICENSE */,
+				7D92E35D2ED2F57E00370CEA /* package.json */,
+				7D92E35E2ED2F57E00370CEA /* README.md */,
+				7D92E35F2ED2F57E00370CEA /* tsconfig.json */,
+			);
+			path = "call-bound";
+			sourceTree = "<group>";
+		};
+		7D92E3662ED2F57E00370CEA /* content-disposition */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3612ED2F57E00370CEA /* HISTORY.md */,
+				7D92E3622ED2F57E00370CEA /* index.js */,
+				7D92E3632ED2F57E00370CEA /* LICENSE */,
+				7D92E3642ED2F57E00370CEA /* package.json */,
+				7D92E3652ED2F57E00370CEA /* README.md */,
+			);
+			path = "content-disposition";
+			sourceTree = "<group>";
+		};
+		7D92E36C2ED2F57E00370CEA /* content-type */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3672ED2F57E00370CEA /* HISTORY.md */,
+				7D92E3682ED2F57E00370CEA /* index.js */,
+				7D92E3692ED2F57E00370CEA /* LICENSE */,
+				7D92E36A2ED2F57E00370CEA /* package.json */,
+				7D92E36B2ED2F57E00370CEA /* README.md */,
+			);
+			path = "content-type";
+			sourceTree = "<group>";
+		};
+		7D92E3722ED2F57E00370CEA /* cookie */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E36D2ED2F57E00370CEA /* index.js */,
+				7D92E36E2ED2F57E00370CEA /* LICENSE */,
+				7D92E36F2ED2F57E00370CEA /* package.json */,
+				7D92E3702ED2F57E00370CEA /* README.md */,
+				7D92E3712ED2F57E00370CEA /* SECURITY.md */,
+			);
+			path = cookie;
+			sourceTree = "<group>";
+		};
+		7D92E3782ED2F57E00370CEA /* cookie-signature */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3732ED2F57E00370CEA /* History.md */,
+				7D92E3742ED2F57E00370CEA /* index.js */,
+				7D92E3752ED2F57E00370CEA /* LICENSE */,
+				7D92E3762ED2F57E00370CEA /* package.json */,
+				7D92E3772ED2F57E00370CEA /* Readme.md */,
+			);
+			path = "cookie-signature";
+			sourceTree = "<group>";
+		};
+		7D92E37A2ED2F57E00370CEA /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3792ED2F57E00370CEA /* index.js */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		7D92E3802ED2F57E00370CEA /* cors */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E37A2ED2F57E00370CEA /* lib */,
+				7D92E37B2ED2F57E00370CEA /* CONTRIBUTING.md */,
+				7D92E37C2ED2F57E00370CEA /* HISTORY.md */,
+				7D92E37D2ED2F57E00370CEA /* LICENSE */,
+				7D92E37E2ED2F57E00370CEA /* package.json */,
+				7D92E37F2ED2F57E00370CEA /* README.md */,
+			);
+			path = cors;
+			sourceTree = "<group>";
+		};
+		7D92E3852ED2F57E00370CEA /* src */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3812ED2F57E00370CEA /* browser.js */,
+				7D92E3822ED2F57E00370CEA /* common.js */,
+				7D92E3832ED2F57E00370CEA /* index.js */,
+				7D92E3842ED2F57E00370CEA /* node.js */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		7D92E3892ED2F57E00370CEA /* debug */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3852ED2F57E00370CEA /* src */,
+				7D92E3862ED2F57E00370CEA /* LICENSE */,
+				7D92E3872ED2F57E00370CEA /* package.json */,
+				7D92E3882ED2F57E00370CEA /* README.md */,
+			);
+			path = debug;
+			sourceTree = "<group>";
+		};
+		7D92E38B2ED2F57E00370CEA /* browser */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E38A2ED2F57E00370CEA /* index.js */,
+			);
+			path = browser;
+			sourceTree = "<group>";
+		};
+		7D92E38C2ED2F57E00370CEA /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E38B2ED2F57E00370CEA /* browser */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		7D92E3922ED2F57E00370CEA /* depd */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E38C2ED2F57E00370CEA /* lib */,
+				7D92E38D2ED2F57E00370CEA /* History.md */,
+				7D92E38E2ED2F57E00370CEA /* index.js */,
+				7D92E38F2ED2F57E00370CEA /* LICENSE */,
+				7D92E3902ED2F57E00370CEA /* package.json */,
+				7D92E3912ED2F57E00370CEA /* Readme.md */,
+			);
+			path = depd;
+			sourceTree = "<group>";
+		};
+		7D92E3972ED2F57E00370CEA /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3932ED2F57E00370CEA /* cli-options.js */,
+				7D92E3942ED2F57E00370CEA /* env-options.js */,
+				7D92E3952ED2F57E00370CEA /* main.js */,
+				7D92E3962ED2F57E00370CEA /* main.d.ts */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		7D92E3A02ED2F57E00370CEA /* dotenv */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3972ED2F57E00370CEA /* lib */,
+				7D92E3982ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E3992ED2F57E00370CEA /* config.js */,
+				7D92E39A2ED2F57E00370CEA /* config.d.ts */,
+				7D92E39B2ED2F57E00370CEA /* LICENSE */,
+				7D92E39C2ED2F57E00370CEA /* package.json */,
+				7D92E39D2ED2F57E00370CEA /* README.md */,
+				7D92E39E2ED2F57E00370CEA /* README-es.md */,
+				7D92E39F2ED2F57E00370CEA /* SECURITY.md */,
+			);
+			path = dotenv;
+			sourceTree = "<group>";
+		};
+		7D92E3A22ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3A12ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E3A62ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3A32ED2F57E00370CEA /* get.js */,
+				7D92E3A42ED2F57E00370CEA /* index.js */,
+				7D92E3A52ED2F57E00370CEA /* set.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E3B22ED2F57E00370CEA /* dunder-proto */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3A22ED2F57E00370CEA /* .github */,
+				7D92E3A62ED2F57E00370CEA /* test */,
+				7D92E3A72ED2F57E00370CEA /* .eslintrc */,
+				7D92E3A82ED2F57E00370CEA /* .nycrc */,
+				7D92E3A92ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E3AA2ED2F57E00370CEA /* get.js */,
+				7D92E3AB2ED2F57E00370CEA /* get.d.ts */,
+				7D92E3AC2ED2F57E00370CEA /* LICENSE */,
+				7D92E3AD2ED2F57E00370CEA /* package.json */,
+				7D92E3AE2ED2F57E00370CEA /* README.md */,
+				7D92E3AF2ED2F57E00370CEA /* set.js */,
+				7D92E3B02ED2F57E00370CEA /* set.d.ts */,
+				7D92E3B12ED2F57E00370CEA /* tsconfig.json */,
+			);
+			path = "dunder-proto";
+			sourceTree = "<group>";
+		};
+		7D92E3B72ED2F57E00370CEA /* ee-first */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3B32ED2F57E00370CEA /* index.js */,
+				7D92E3B42ED2F57E00370CEA /* LICENSE */,
+				7D92E3B52ED2F57E00370CEA /* package.json */,
+				7D92E3B62ED2F57E00370CEA /* README.md */,
+			);
+			path = "ee-first";
+			sourceTree = "<group>";
+		};
+		7D92E3BC2ED2F57E00370CEA /* encodeurl */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3B82ED2F57E00370CEA /* index.js */,
+				7D92E3B92ED2F57E00370CEA /* LICENSE */,
+				7D92E3BA2ED2F57E00370CEA /* package.json */,
+				7D92E3BB2ED2F57E00370CEA /* README.md */,
+			);
+			path = encodeurl;
+			sourceTree = "<group>";
+		};
+		7D92E3BE2ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3BD2ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E3C02ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3BF2ED2F57E00370CEA /* index.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E3CA2ED2F57E00370CEA /* es-define-property */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3BE2ED2F57E00370CEA /* .github */,
+				7D92E3C02ED2F57E00370CEA /* test */,
+				7D92E3C12ED2F57E00370CEA /* .eslintrc */,
+				7D92E3C22ED2F57E00370CEA /* .nycrc */,
+				7D92E3C32ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E3C42ED2F57E00370CEA /* index.js */,
+				7D92E3C52ED2F57E00370CEA /* index.d.ts */,
+				7D92E3C62ED2F57E00370CEA /* LICENSE */,
+				7D92E3C72ED2F57E00370CEA /* package.json */,
+				7D92E3C82ED2F57E00370CEA /* README.md */,
+				7D92E3C92ED2F57E00370CEA /* tsconfig.json */,
+			);
+			path = "es-define-property";
+			sourceTree = "<group>";
+		};
+		7D92E3CC2ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3CB2ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E3CE2ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3CD2ED2F57E00370CEA /* index.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E3E32ED2F57E00370CEA /* es-errors */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3CC2ED2F57E00370CEA /* .github */,
+				7D92E3CE2ED2F57E00370CEA /* test */,
+				7D92E3CF2ED2F57E00370CEA /* .eslintrc */,
+				7D92E3D02ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E3D12ED2F57E00370CEA /* eval.js */,
+				7D92E3D22ED2F57E00370CEA /* eval.d.ts */,
+				7D92E3D32ED2F57E00370CEA /* index.js */,
+				7D92E3D42ED2F57E00370CEA /* index.d.ts */,
+				7D92E3D52ED2F57E00370CEA /* LICENSE */,
+				7D92E3D62ED2F57E00370CEA /* package.json */,
+				7D92E3D72ED2F57E00370CEA /* range.js */,
+				7D92E3D82ED2F57E00370CEA /* range.d.ts */,
+				7D92E3D92ED2F57E00370CEA /* README.md */,
+				7D92E3DA2ED2F57E00370CEA /* ref.js */,
+				7D92E3DB2ED2F57E00370CEA /* ref.d.ts */,
+				7D92E3DC2ED2F57E00370CEA /* syntax.js */,
+				7D92E3DD2ED2F57E00370CEA /* syntax.d.ts */,
+				7D92E3DE2ED2F57E00370CEA /* tsconfig.json */,
+				7D92E3DF2ED2F57E00370CEA /* type.js */,
+				7D92E3E02ED2F57E00370CEA /* type.d.ts */,
+				7D92E3E12ED2F57E00370CEA /* uri.js */,
+				7D92E3E22ED2F57E00370CEA /* uri.d.ts */,
+			);
+			path = "es-errors";
+			sourceTree = "<group>";
+		};
+		7D92E3E52ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3E42ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E3E72ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3E62ED2F57E00370CEA /* index.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E3F62ED2F57E00370CEA /* es-object-atoms */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3E52ED2F57E00370CEA /* .github */,
+				7D92E3E72ED2F57E00370CEA /* test */,
+				7D92E3E82ED2F57E00370CEA /* .eslintrc */,
+				7D92E3E92ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E3EA2ED2F57E00370CEA /* index.js */,
+				7D92E3EB2ED2F57E00370CEA /* index.d.ts */,
+				7D92E3EC2ED2F57E00370CEA /* isObject.js */,
+				7D92E3ED2ED2F57E00370CEA /* isObject.d.ts */,
+				7D92E3EE2ED2F57E00370CEA /* LICENSE */,
+				7D92E3EF2ED2F57E00370CEA /* package.json */,
+				7D92E3F02ED2F57E00370CEA /* README.md */,
+				7D92E3F12ED2F57E00370CEA /* RequireObjectCoercible.js */,
+				7D92E3F22ED2F57E00370CEA /* RequireObjectCoercible.d.ts */,
+				7D92E3F32ED2F57E00370CEA /* ToObject.js */,
+				7D92E3F42ED2F57E00370CEA /* ToObject.d.ts */,
+				7D92E3F52ED2F57E00370CEA /* tsconfig.json */,
+			);
+			path = "es-object-atoms";
+			sourceTree = "<group>";
+		};
+		7D92E3FB2ED2F57E00370CEA /* escape-html */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3F72ED2F57E00370CEA /* index.js */,
+				7D92E3F82ED2F57E00370CEA /* LICENSE */,
+				7D92E3F92ED2F57E00370CEA /* package.json */,
+				7D92E3FA2ED2F57E00370CEA /* Readme.md */,
+			);
+			path = "escape-html";
+			sourceTree = "<group>";
+		};
+		7D92E4012ED2F57E00370CEA /* etag */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3FC2ED2F57E00370CEA /* HISTORY.md */,
+				7D92E3FD2ED2F57E00370CEA /* index.js */,
+				7D92E3FE2ED2F57E00370CEA /* LICENSE */,
+				7D92E3FF2ED2F57E00370CEA /* package.json */,
+				7D92E4002ED2F57E00370CEA /* README.md */,
+			);
+			path = etag;
+			sourceTree = "<group>";
+		};
+		7D92E4082ED2F57E00370CEA /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4022ED2F57E00370CEA /* application.js */,
+				7D92E4032ED2F57E00370CEA /* express.js */,
+				7D92E4042ED2F57E00370CEA /* request.js */,
+				7D92E4052ED2F57E00370CEA /* response.js */,
+				7D92E4062ED2F57E00370CEA /* utils.js */,
+				7D92E4072ED2F57E00370CEA /* view.js */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		7D92E40E2ED2F57E00370CEA /* express */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4082ED2F57E00370CEA /* lib */,
+				7D92E4092ED2F57E00370CEA /* History.md */,
+				7D92E40A2ED2F57E00370CEA /* index.js */,
+				7D92E40B2ED2F57E00370CEA /* LICENSE */,
+				7D92E40C2ED2F57E00370CEA /* package.json */,
+				7D92E40D2ED2F57E00370CEA /* Readme.md */,
+			);
+			path = express;
+			sourceTree = "<group>";
+		};
+		7D92E4142ED2F57E00370CEA /* finalhandler */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E40F2ED2F57E00370CEA /* HISTORY.md */,
+				7D92E4102ED2F57E00370CEA /* index.js */,
+				7D92E4112ED2F57E00370CEA /* LICENSE */,
+				7D92E4122ED2F57E00370CEA /* package.json */,
+				7D92E4132ED2F57E00370CEA /* README.md */,
+			);
+			path = finalhandler;
+			sourceTree = "<group>";
+		};
+		7D92E41A2ED2F57E00370CEA /* forwarded */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4152ED2F57E00370CEA /* HISTORY.md */,
+				7D92E4162ED2F57E00370CEA /* index.js */,
+				7D92E4172ED2F57E00370CEA /* LICENSE */,
+				7D92E4182ED2F57E00370CEA /* package.json */,
+				7D92E4192ED2F57E00370CEA /* README.md */,
+			);
+			path = forwarded;
+			sourceTree = "<group>";
+		};
+		7D92E4202ED2F57E00370CEA /* fresh */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E41B2ED2F57E00370CEA /* HISTORY.md */,
+				7D92E41C2ED2F57E00370CEA /* index.js */,
+				7D92E41D2ED2F57E00370CEA /* LICENSE */,
+				7D92E41E2ED2F57E00370CEA /* package.json */,
+				7D92E41F2ED2F57E00370CEA /* README.md */,
+			);
+			path = fresh;
+			sourceTree = "<group>";
+		};
+		7D92E4232ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4212ED2F57E00370CEA /* FUNDING.yml */,
+				7D92E4222ED2F57E00370CEA /* SECURITY.md */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E4262ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4242ED2F57E00370CEA /* .eslintrc */,
+				7D92E4252ED2F57E00370CEA /* index.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E42F2ED2F57E00370CEA /* function-bind */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4232ED2F57E00370CEA /* .github */,
+				7D92E4262ED2F57E00370CEA /* test */,
+				7D92E4272ED2F57E00370CEA /* .eslintrc */,
+				7D92E4282ED2F57E00370CEA /* .nycrc */,
+				7D92E4292ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E42A2ED2F57E00370CEA /* implementation.js */,
+				7D92E42B2ED2F57E00370CEA /* index.js */,
+				7D92E42C2ED2F57E00370CEA /* LICENSE */,
+				7D92E42D2ED2F57E00370CEA /* package.json */,
+				7D92E42E2ED2F57E00370CEA /* README.md */,
+			);
+			path = "function-bind";
+			sourceTree = "<group>";
+		};
+		7D92E4312ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4302ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E4332ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4322ED2F57E00370CEA /* GetIntrinsic.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E43B2ED2F57E00370CEA /* get-intrinsic */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4312ED2F57E00370CEA /* .github */,
+				7D92E4332ED2F57E00370CEA /* test */,
+				7D92E4342ED2F57E00370CEA /* .eslintrc */,
+				7D92E4352ED2F57E00370CEA /* .nycrc */,
+				7D92E4362ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E4372ED2F57E00370CEA /* index.js */,
+				7D92E4382ED2F57E00370CEA /* LICENSE */,
+				7D92E4392ED2F57E00370CEA /* package.json */,
+				7D92E43A2ED2F57E00370CEA /* README.md */,
+			);
+			path = "get-intrinsic";
+			sourceTree = "<group>";
+		};
+		7D92E43D2ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E43C2ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E43F2ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E43E2ED2F57E00370CEA /* index.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E44D2ED2F57E00370CEA /* get-proto */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E43D2ED2F57E00370CEA /* .github */,
+				7D92E43F2ED2F57E00370CEA /* test */,
+				7D92E4402ED2F57E00370CEA /* .eslintrc */,
+				7D92E4412ED2F57E00370CEA /* .nycrc */,
+				7D92E4422ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E4432ED2F57E00370CEA /* index.js */,
+				7D92E4442ED2F57E00370CEA /* index.d.ts */,
+				7D92E4452ED2F57E00370CEA /* LICENSE */,
+				7D92E4462ED2F57E00370CEA /* Object.getPrototypeOf.js */,
+				7D92E4472ED2F57E00370CEA /* Object.getPrototypeOf.d.ts */,
+				7D92E4482ED2F57E00370CEA /* package.json */,
+				7D92E4492ED2F57E00370CEA /* README.md */,
+				7D92E44A2ED2F57E00370CEA /* Reflect.getPrototypeOf.js */,
+				7D92E44B2ED2F57E00370CEA /* Reflect.getPrototypeOf.d.ts */,
+				7D92E44C2ED2F57E00370CEA /* tsconfig.json */,
+			);
+			path = "get-proto";
+			sourceTree = "<group>";
+		};
+		7D92E44F2ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E44E2ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E4512ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4502ED2F57E00370CEA /* index.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E45C2ED2F57E00370CEA /* gopd */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E44F2ED2F57E00370CEA /* .github */,
+				7D92E4512ED2F57E00370CEA /* test */,
+				7D92E4522ED2F57E00370CEA /* .eslintrc */,
+				7D92E4532ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E4542ED2F57E00370CEA /* gOPD.js */,
+				7D92E4552ED2F57E00370CEA /* gOPD.d.ts */,
+				7D92E4562ED2F57E00370CEA /* index.js */,
+				7D92E4572ED2F57E00370CEA /* index.d.ts */,
+				7D92E4582ED2F57E00370CEA /* LICENSE */,
+				7D92E4592ED2F57E00370CEA /* package.json */,
+				7D92E45A2ED2F57E00370CEA /* README.md */,
+				7D92E45B2ED2F57E00370CEA /* tsconfig.json */,
+			);
+			path = gopd;
+			sourceTree = "<group>";
+		};
+		7D92E45E2ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E45D2ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E4612ED2F57E00370CEA /* shams */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E45F2ED2F57E00370CEA /* core-js.js */,
+				7D92E4602ED2F57E00370CEA /* get-own-property-symbols.js */,
+			);
+			path = shams;
+			sourceTree = "<group>";
+		};
+		7D92E4642ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4612ED2F57E00370CEA /* shams */,
+				7D92E4622ED2F57E00370CEA /* index.js */,
+				7D92E4632ED2F57E00370CEA /* tests.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E4702ED2F57E00370CEA /* has-symbols */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E45E2ED2F57E00370CEA /* .github */,
+				7D92E4642ED2F57E00370CEA /* test */,
+				7D92E4652ED2F57E00370CEA /* .eslintrc */,
+				7D92E4662ED2F57E00370CEA /* .nycrc */,
+				7D92E4672ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E4682ED2F57E00370CEA /* index.js */,
+				7D92E4692ED2F57E00370CEA /* index.d.ts */,
+				7D92E46A2ED2F57E00370CEA /* LICENSE */,
+				7D92E46B2ED2F57E00370CEA /* package.json */,
+				7D92E46C2ED2F57E00370CEA /* README.md */,
+				7D92E46D2ED2F57E00370CEA /* shams.js */,
+				7D92E46E2ED2F57E00370CEA /* shams.d.ts */,
+				7D92E46F2ED2F57E00370CEA /* tsconfig.json */,
+			);
+			path = "has-symbols";
+			sourceTree = "<group>";
+		};
+		7D92E4722ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4712ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E47C2ED2F57E00370CEA /* hasown */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4722ED2F57E00370CEA /* .github */,
+				7D92E4732ED2F57E00370CEA /* .eslintrc */,
+				7D92E4742ED2F57E00370CEA /* .nycrc */,
+				7D92E4752ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E4762ED2F57E00370CEA /* index.js */,
+				7D92E4772ED2F57E00370CEA /* index.d.ts */,
+				7D92E4782ED2F57E00370CEA /* LICENSE */,
+				7D92E4792ED2F57E00370CEA /* package.json */,
+				7D92E47A2ED2F57E00370CEA /* README.md */,
+				7D92E47B2ED2F57E00370CEA /* tsconfig.json */,
+			);
+			path = hasown;
+			sourceTree = "<group>";
+		};
+		7D92E4822ED2F57E00370CEA /* http-errors */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E47D2ED2F57E00370CEA /* HISTORY.md */,
+				7D92E47E2ED2F57E00370CEA /* index.js */,
+				7D92E47F2ED2F57E00370CEA /* LICENSE */,
+				7D92E4802ED2F57E00370CEA /* package.json */,
+				7D92E4812ED2F57E00370CEA /* README.md */,
+			);
+			path = "http-errors";
+			sourceTree = "<group>";
+		};
+		7D92E4842ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4832ED2F57E00370CEA /* dependabot.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E4872ED2F57E00370CEA /* codeStyles */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4852ED2F57E00370CEA /* codeStyleConfig.xml */,
+				7D92E4862ED2F57E00370CEA /* Project.xml */,
+			);
+			path = codeStyles;
+			sourceTree = "<group>";
+		};
+		7D92E4892ED2F57E00370CEA /* inspectionProfiles */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4882ED2F57E00370CEA /* Project_Default.xml */,
+			);
+			path = inspectionProfiles;
+			sourceTree = "<group>";
+		};
+		7D92E48D2ED2F57E00370CEA /* .idea */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4872ED2F57E00370CEA /* codeStyles */,
+				7D92E4892ED2F57E00370CEA /* inspectionProfiles */,
+				7D92E48A2ED2F57E00370CEA /* iconv-lite.iml */,
+				7D92E48B2ED2F57E00370CEA /* modules.xml */,
+				7D92E48C2ED2F57E00370CEA /* vcs.xml */,
+			);
+			path = .idea;
+			sourceTree = "<group>";
+		};
+		7D92E4962ED2F57E00370CEA /* tables */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E48E2ED2F57E00370CEA /* big5-added.json */,
+				7D92E48F2ED2F57E00370CEA /* cp936.json */,
+				7D92E4902ED2F57E00370CEA /* cp949.json */,
+				7D92E4912ED2F57E00370CEA /* cp950.json */,
+				7D92E4922ED2F57E00370CEA /* eucjp.json */,
+				7D92E4932ED2F57E00370CEA /* gb18030-ranges.json */,
+				7D92E4942ED2F57E00370CEA /* gbk-added.json */,
+				7D92E4952ED2F57E00370CEA /* shiftjis.json */,
+			);
+			path = tables;
+			sourceTree = "<group>";
+		};
+		7D92E4A12ED2F57E00370CEA /* encodings */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4962ED2F57E00370CEA /* tables */,
+				7D92E4972ED2F57E00370CEA /* dbcs-codec.js */,
+				7D92E4982ED2F57E00370CEA /* dbcs-data.js */,
+				7D92E4992ED2F57E00370CEA /* index.js */,
+				7D92E49A2ED2F57E00370CEA /* internal.js */,
+				7D92E49B2ED2F57E00370CEA /* sbcs-codec.js */,
+				7D92E49C2ED2F57E00370CEA /* sbcs-data.js */,
+				7D92E49D2ED2F57E00370CEA /* sbcs-data-generated.js */,
+				7D92E49E2ED2F57E00370CEA /* utf7.js */,
+				7D92E49F2ED2F57E00370CEA /* utf16.js */,
+				7D92E4A02ED2F57E00370CEA /* utf32.js */,
+			);
+			path = encodings;
+			sourceTree = "<group>";
+		};
+		7D92E4A62ED2F57E00370CEA /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4A22ED2F57E00370CEA /* bom-handling.js */,
+				7D92E4A32ED2F57E00370CEA /* index.js */,
+				7D92E4A42ED2F57E00370CEA /* index.d.ts */,
+				7D92E4A52ED2F57E00370CEA /* streams.js */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		7D92E4AB2ED2F57E00370CEA /* iconv-lite */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4842ED2F57E00370CEA /* .github */,
+				7D92E48D2ED2F57E00370CEA /* .idea */,
+				7D92E4A12ED2F57E00370CEA /* encodings */,
+				7D92E4A62ED2F57E00370CEA /* lib */,
+				7D92E4A72ED2F57E00370CEA /* Changelog.md */,
+				7D92E4A82ED2F57E00370CEA /* LICENSE */,
+				7D92E4A92ED2F57E00370CEA /* package.json */,
+				7D92E4AA2ED2F57E00370CEA /* README.md */,
+			);
+			path = "iconv-lite";
+			sourceTree = "<group>";
+		};
+		7D92E4B12ED2F57E00370CEA /* inherits */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4AC2ED2F57E00370CEA /* inherits.js */,
+				7D92E4AD2ED2F57E00370CEA /* inherits_browser.js */,
+				7D92E4AE2ED2F57E00370CEA /* LICENSE */,
+				7D92E4AF2ED2F57E00370CEA /* package.json */,
+				7D92E4B02ED2F57E00370CEA /* README.md */,
+			);
+			path = inherits;
+			sourceTree = "<group>";
+		};
+		7D92E4B42ED2F57E00370CEA /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4B22ED2F57E00370CEA /* ipaddr.js */,
+				7D92E4B32ED2F57E00370CEA /* ipaddr.js.d.ts */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		7D92E4B92ED2F57E00370CEA /* ipaddr.js */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4B42ED2F57E00370CEA /* lib */,
+				7D92E4B52ED2F57E00370CEA /* ipaddr.min.js */,
+				7D92E4B62ED2F57E00370CEA /* LICENSE */,
+				7D92E4B72ED2F57E00370CEA /* package.json */,
+				7D92E4B82ED2F57E00370CEA /* README.md */,
+			);
+			path = ipaddr.js;
+			sourceTree = "<group>";
+		};
+		7D92E4C02ED2F57E00370CEA /* is-promise */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4BA2ED2F57E00370CEA /* index.js */,
+				7D92E4BB2ED2F57E00370CEA /* index.mjs */,
+				7D92E4BC2ED2F57E00370CEA /* index.d.ts */,
+				7D92E4BD2ED2F57E00370CEA /* LICENSE */,
+				7D92E4BE2ED2F57E00370CEA /* package.json */,
+				7D92E4BF2ED2F57E00370CEA /* readme.md */,
+			);
+			path = "is-promise";
+			sourceTree = "<group>";
+		};
+		7D92E4C22ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4C12ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E4C92ED2F57E00370CEA /* constants */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4C32ED2F57E00370CEA /* maxArrayLength.js */,
+				7D92E4C42ED2F57E00370CEA /* maxArrayLength.d.ts */,
+				7D92E4C52ED2F57E00370CEA /* maxSafeInteger.js */,
+				7D92E4C62ED2F57E00370CEA /* maxSafeInteger.d.ts */,
+				7D92E4C72ED2F57E00370CEA /* maxValue.js */,
+				7D92E4C82ED2F57E00370CEA /* maxValue.d.ts */,
+			);
+			path = constants;
+			sourceTree = "<group>";
+		};
+		7D92E4CB2ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4CA2ED2F57E00370CEA /* index.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E4EA2ED2F57E00370CEA /* math-intrinsics */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4C22ED2F57E00370CEA /* .github */,
+				7D92E4C92ED2F57E00370CEA /* constants */,
+				7D92E4CB2ED2F57E00370CEA /* test */,
+				7D92E4CC2ED2F57E00370CEA /* .eslintrc */,
+				7D92E4CD2ED2F57E00370CEA /* abs.js */,
+				7D92E4CE2ED2F57E00370CEA /* abs.d.ts */,
+				7D92E4CF2ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E4D02ED2F57E00370CEA /* floor.js */,
+				7D92E4D12ED2F57E00370CEA /* floor.d.ts */,
+				7D92E4D22ED2F57E00370CEA /* isFinite.js */,
+				7D92E4D32ED2F57E00370CEA /* isFinite.d.ts */,
+				7D92E4D42ED2F57E00370CEA /* isInteger.js */,
+				7D92E4D52ED2F57E00370CEA /* isInteger.d.ts */,
+				7D92E4D62ED2F57E00370CEA /* isNaN.js */,
+				7D92E4D72ED2F57E00370CEA /* isNaN.d.ts */,
+				7D92E4D82ED2F57E00370CEA /* isNegativeZero.js */,
+				7D92E4D92ED2F57E00370CEA /* isNegativeZero.d.ts */,
+				7D92E4DA2ED2F57E00370CEA /* LICENSE */,
+				7D92E4DB2ED2F57E00370CEA /* max.js */,
+				7D92E4DC2ED2F57E00370CEA /* max.d.ts */,
+				7D92E4DD2ED2F57E00370CEA /* min.js */,
+				7D92E4DE2ED2F57E00370CEA /* min.d.ts */,
+				7D92E4DF2ED2F57E00370CEA /* mod.js */,
+				7D92E4E02ED2F57E00370CEA /* mod.d.ts */,
+				7D92E4E12ED2F57E00370CEA /* package.json */,
+				7D92E4E22ED2F57E00370CEA /* pow.js */,
+				7D92E4E32ED2F57E00370CEA /* pow.d.ts */,
+				7D92E4E42ED2F57E00370CEA /* README.md */,
+				7D92E4E52ED2F57E00370CEA /* round.js */,
+				7D92E4E62ED2F57E00370CEA /* round.d.ts */,
+				7D92E4E72ED2F57E00370CEA /* sign.js */,
+				7D92E4E82ED2F57E00370CEA /* sign.d.ts */,
+				7D92E4E92ED2F57E00370CEA /* tsconfig.json */,
+			);
+			path = "math-intrinsics";
+			sourceTree = "<group>";
+		};
+		7D92E4F02ED2F57E00370CEA /* media-typer */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4EB2ED2F57E00370CEA /* HISTORY.md */,
+				7D92E4EC2ED2F57E00370CEA /* index.js */,
+				7D92E4ED2ED2F57E00370CEA /* LICENSE */,
+				7D92E4EE2ED2F57E00370CEA /* package.json */,
+				7D92E4EF2ED2F57E00370CEA /* README.md */,
+			);
+			path = "media-typer";
+			sourceTree = "<group>";
+		};
+		7D92E4F62ED2F57E00370CEA /* merge-descriptors */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4F12ED2F57E00370CEA /* index.js */,
+				7D92E4F22ED2F57E00370CEA /* index.d.ts */,
+				7D92E4F32ED2F57E00370CEA /* license */,
+				7D92E4F42ED2F57E00370CEA /* package.json */,
+				7D92E4F52ED2F57E00370CEA /* readme.md */,
+			);
+			path = "merge-descriptors";
+			sourceTree = "<group>";
+		};
+		7D92E4FD2ED2F57E00370CEA /* mime-db */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4F72ED2F57E00370CEA /* db.json */,
+				7D92E4F82ED2F57E00370CEA /* HISTORY.md */,
+				7D92E4F92ED2F57E00370CEA /* index.js */,
+				7D92E4FA2ED2F57E00370CEA /* LICENSE */,
+				7D92E4FB2ED2F57E00370CEA /* package.json */,
+				7D92E4FC2ED2F57E00370CEA /* README.md */,
+			);
+			path = "mime-db";
+			sourceTree = "<group>";
+		};
+		7D92E5042ED2F57E00370CEA /* mime-types */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E4FE2ED2F57E00370CEA /* HISTORY.md */,
+				7D92E4FF2ED2F57E00370CEA /* index.js */,
+				7D92E5002ED2F57E00370CEA /* LICENSE */,
+				7D92E5012ED2F57E00370CEA /* mimeScore.js */,
+				7D92E5022ED2F57E00370CEA /* package.json */,
+				7D92E5032ED2F57E00370CEA /* README.md */,
+			);
+			path = "mime-types";
+			sourceTree = "<group>";
+		};
+		7D92E5092ED2F57E00370CEA /* ms */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5052ED2F57E00370CEA /* index.js */,
+				7D92E5062ED2F57E00370CEA /* license.md */,
+				7D92E5072ED2F57E00370CEA /* package.json */,
+				7D92E5082ED2F57E00370CEA /* readme.md */,
+			);
+			path = ms;
+			sourceTree = "<group>";
+		};
+		7D92E50E2ED2F57E00370CEA /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E50A2ED2F57E00370CEA /* charset.js */,
+				7D92E50B2ED2F57E00370CEA /* encoding.js */,
+				7D92E50C2ED2F57E00370CEA /* language.js */,
+				7D92E50D2ED2F57E00370CEA /* mediaType.js */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		7D92E5142ED2F57E00370CEA /* negotiator */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E50E2ED2F57E00370CEA /* lib */,
+				7D92E50F2ED2F57E00370CEA /* HISTORY.md */,
+				7D92E5102ED2F57E00370CEA /* index.js */,
+				7D92E5112ED2F57E00370CEA /* LICENSE */,
+				7D92E5122ED2F57E00370CEA /* package.json */,
+				7D92E5132ED2F57E00370CEA /* README.md */,
+			);
+			path = negotiator;
+			sourceTree = "<group>";
+		};
+		7D92E5192ED2F57E00370CEA /* object-assign */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5152ED2F57E00370CEA /* index.js */,
+				7D92E5162ED2F57E00370CEA /* license */,
+				7D92E5172ED2F57E00370CEA /* package.json */,
+				7D92E5182ED2F57E00370CEA /* readme.md */,
+			);
+			path = "object-assign";
+			sourceTree = "<group>";
+		};
+		7D92E51B2ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E51A2ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E5202ED2F57E00370CEA /* example */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E51C2ED2F57E00370CEA /* all.js */,
+				7D92E51D2ED2F57E00370CEA /* circular.js */,
+				7D92E51E2ED2F57E00370CEA /* fn.js */,
+				7D92E51F2ED2F57E00370CEA /* inspect.js */,
+			);
+			path = example;
+			sourceTree = "<group>";
+		};
+		7D92E5222ED2F57E00370CEA /* browser */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5212ED2F57E00370CEA /* dom.js */,
+			);
+			path = browser;
+			sourceTree = "<group>";
+		};
+		7D92E5352ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5222ED2F57E00370CEA /* browser */,
+				7D92E5232ED2F57E00370CEA /* bigint.js */,
+				7D92E5242ED2F57E00370CEA /* circular.js */,
+				7D92E5252ED2F57E00370CEA /* deep.js */,
+				7D92E5262ED2F57E00370CEA /* element.js */,
+				7D92E5272ED2F57E00370CEA /* err.js */,
+				7D92E5282ED2F57E00370CEA /* fakes.js */,
+				7D92E5292ED2F57E00370CEA /* fn.js */,
+				7D92E52A2ED2F57E00370CEA /* global.js */,
+				7D92E52B2ED2F57E00370CEA /* has.js */,
+				7D92E52C2ED2F57E00370CEA /* holes.js */,
+				7D92E52D2ED2F57E00370CEA /* indent-option.js */,
+				7D92E52E2ED2F57E00370CEA /* inspect.js */,
+				7D92E52F2ED2F57E00370CEA /* lowbyte.js */,
+				7D92E5302ED2F57E00370CEA /* number.js */,
+				7D92E5312ED2F57E00370CEA /* quoteStyle.js */,
+				7D92E5322ED2F57E00370CEA /* toStringTag.js */,
+				7D92E5332ED2F57E00370CEA /* undef.js */,
+				7D92E5342ED2F57E00370CEA /* values.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E5402ED2F57E00370CEA /* object-inspect */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E51B2ED2F57E00370CEA /* .github */,
+				7D92E5202ED2F57E00370CEA /* example */,
+				7D92E5352ED2F57E00370CEA /* test */,
+				7D92E5362ED2F57E00370CEA /* .eslintrc */,
+				7D92E5372ED2F57E00370CEA /* .nycrc */,
+				7D92E5382ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E5392ED2F57E00370CEA /* index.js */,
+				7D92E53A2ED2F57E00370CEA /* LICENSE */,
+				7D92E53B2ED2F57E00370CEA /* package.json */,
+				7D92E53C2ED2F57E00370CEA /* package-support.json */,
+				7D92E53D2ED2F57E00370CEA /* readme.markdown */,
+				7D92E53E2ED2F57E00370CEA /* test-core-js.js */,
+				7D92E53F2ED2F57E00370CEA /* util.inspect.js */,
+			);
+			path = "object-inspect";
+			sourceTree = "<group>";
+		};
+		7D92E5462ED2F57E00370CEA /* on-finished */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5412ED2F57E00370CEA /* HISTORY.md */,
+				7D92E5422ED2F57E00370CEA /* index.js */,
+				7D92E5432ED2F57E00370CEA /* LICENSE */,
+				7D92E5442ED2F57E00370CEA /* package.json */,
+				7D92E5452ED2F57E00370CEA /* README.md */,
+			);
+			path = "on-finished";
+			sourceTree = "<group>";
+		};
+		7D92E54B2ED2F57E00370CEA /* once */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5472ED2F57E00370CEA /* LICENSE */,
+				7D92E5482ED2F57E00370CEA /* once.js */,
+				7D92E5492ED2F57E00370CEA /* package.json */,
+				7D92E54A2ED2F57E00370CEA /* README.md */,
+			);
+			path = once;
+			sourceTree = "<group>";
+		};
+		7D92E5512ED2F57E00370CEA /* parseurl */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E54C2ED2F57E00370CEA /* HISTORY.md */,
+				7D92E54D2ED2F57E00370CEA /* index.js */,
+				7D92E54E2ED2F57E00370CEA /* LICENSE */,
+				7D92E54F2ED2F57E00370CEA /* package.json */,
+				7D92E5502ED2F57E00370CEA /* README.md */,
+			);
+			path = parseurl;
+			sourceTree = "<group>";
+		};
+		7D92E5552ED2F57E00370CEA /* dist */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5522ED2F57E00370CEA /* index.js */,
+				7D92E5532ED2F57E00370CEA /* index.d.ts */,
+				7D92E5542ED2F57E00370CEA /* index.js.map */,
+			);
+			path = dist;
+			sourceTree = "<group>";
+		};
+		7D92E5592ED2F57E00370CEA /* path-to-regexp */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5552ED2F57E00370CEA /* dist */,
+				7D92E5562ED2F57E00370CEA /* LICENSE */,
+				7D92E5572ED2F57E00370CEA /* package.json */,
+				7D92E5582ED2F57E00370CEA /* Readme.md */,
+			);
+			path = "path-to-regexp";
+			sourceTree = "<group>";
+		};
+		7D92E55F2ED2F57E00370CEA /* proxy-addr */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E55A2ED2F57E00370CEA /* HISTORY.md */,
+				7D92E55B2ED2F57E00370CEA /* index.js */,
+				7D92E55C2ED2F57E00370CEA /* LICENSE */,
+				7D92E55D2ED2F57E00370CEA /* package.json */,
+				7D92E55E2ED2F57E00370CEA /* README.md */,
+			);
+			path = "proxy-addr";
+			sourceTree = "<group>";
+		};
+		7D92E5612ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5602ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E5632ED2F57E00370CEA /* dist */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5622ED2F57E00370CEA /* qs.js */,
+			);
+			path = dist;
+			sourceTree = "<group>";
+		};
+		7D92E5692ED2F57E00370CEA /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5642ED2F57E00370CEA /* formats.js */,
+				7D92E5652ED2F57E00370CEA /* index.js */,
+				7D92E5662ED2F57E00370CEA /* parse.js */,
+				7D92E5672ED2F57E00370CEA /* stringify.js */,
+				7D92E5682ED2F57E00370CEA /* utils.js */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		7D92E56E2ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E56A2ED2F57E00370CEA /* empty-keys-cases.js */,
+				7D92E56B2ED2F57E00370CEA /* parse.js */,
+				7D92E56C2ED2F57E00370CEA /* stringify.js */,
+				7D92E56D2ED2F57E00370CEA /* utils.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E5762ED2F57E00370CEA /* qs */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5612ED2F57E00370CEA /* .github */,
+				7D92E5632ED2F57E00370CEA /* dist */,
+				7D92E5692ED2F57E00370CEA /* lib */,
+				7D92E56E2ED2F57E00370CEA /* test */,
+				7D92E56F2ED2F57E00370CEA /* .editorconfig */,
+				7D92E5702ED2F57E00370CEA /* .eslintrc */,
+				7D92E5712ED2F57E00370CEA /* .nycrc */,
+				7D92E5722ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E5732ED2F57E00370CEA /* LICENSE.md */,
+				7D92E5742ED2F57E00370CEA /* package.json */,
+				7D92E5752ED2F57E00370CEA /* README.md */,
+			);
+			path = qs;
+			sourceTree = "<group>";
+		};
+		7D92E57C2ED2F57E00370CEA /* range-parser */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5772ED2F57E00370CEA /* HISTORY.md */,
+				7D92E5782ED2F57E00370CEA /* index.js */,
+				7D92E5792ED2F57E00370CEA /* LICENSE */,
+				7D92E57A2ED2F57E00370CEA /* package.json */,
+				7D92E57B2ED2F57E00370CEA /* README.md */,
+			);
+			path = "range-parser";
+			sourceTree = "<group>";
+		};
+		7D92E5852ED2F57E00370CEA /* tables */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E57D2ED2F57E00370CEA /* big5-added.json */,
+				7D92E57E2ED2F57E00370CEA /* cp936.json */,
+				7D92E57F2ED2F57E00370CEA /* cp949.json */,
+				7D92E5802ED2F57E00370CEA /* cp950.json */,
+				7D92E5812ED2F57E00370CEA /* eucjp.json */,
+				7D92E5822ED2F57E00370CEA /* gb18030-ranges.json */,
+				7D92E5832ED2F57E00370CEA /* gbk-added.json */,
+				7D92E5842ED2F57E00370CEA /* shiftjis.json */,
+			);
+			path = tables;
+			sourceTree = "<group>";
+		};
+		7D92E5902ED2F57E00370CEA /* encodings */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5852ED2F57E00370CEA /* tables */,
+				7D92E5862ED2F57E00370CEA /* dbcs-codec.js */,
+				7D92E5872ED2F57E00370CEA /* dbcs-data.js */,
+				7D92E5882ED2F57E00370CEA /* index.js */,
+				7D92E5892ED2F57E00370CEA /* internal.js */,
+				7D92E58A2ED2F57E00370CEA /* sbcs-codec.js */,
+				7D92E58B2ED2F57E00370CEA /* sbcs-data.js */,
+				7D92E58C2ED2F57E00370CEA /* sbcs-data-generated.js */,
+				7D92E58D2ED2F57E00370CEA /* utf7.js */,
+				7D92E58E2ED2F57E00370CEA /* utf16.js */,
+				7D92E58F2ED2F57E00370CEA /* utf32.js */,
+			);
+			path = encodings;
+			sourceTree = "<group>";
+		};
+		7D92E5922ED2F57E00370CEA /* helpers */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5912ED2F57E00370CEA /* merge-exports.js */,
+			);
+			path = helpers;
+			sourceTree = "<group>";
+		};
+		7D92E5972ED2F57E00370CEA /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5922ED2F57E00370CEA /* helpers */,
+				7D92E5932ED2F57E00370CEA /* bom-handling.js */,
+				7D92E5942ED2F57E00370CEA /* index.js */,
+				7D92E5952ED2F57E00370CEA /* index.d.ts */,
+				7D92E5962ED2F57E00370CEA /* streams.js */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		7D92E59C2ED2F57E00370CEA /* iconv-lite */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5902ED2F57E00370CEA /* encodings */,
+				7D92E5972ED2F57E00370CEA /* lib */,
+				7D92E5982ED2F57E00370CEA /* Changelog.md */,
+				7D92E5992ED2F57E00370CEA /* LICENSE */,
+				7D92E59A2ED2F57E00370CEA /* package.json */,
+				7D92E59B2ED2F57E00370CEA /* README.md */,
+			);
+			path = "iconv-lite";
+			sourceTree = "<group>";
+		};
+		7D92E59D2ED2F57E00370CEA /* node_modules */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E59C2ED2F57E00370CEA /* iconv-lite */,
+			);
+			path = node_modules;
+			sourceTree = "<group>";
+		};
+		7D92E5A32ED2F57E00370CEA /* raw-body */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E59D2ED2F57E00370CEA /* node_modules */,
+				7D92E59E2ED2F57E00370CEA /* index.js */,
+				7D92E59F2ED2F57E00370CEA /* index.d.ts */,
+				7D92E5A02ED2F57E00370CEA /* LICENSE */,
+				7D92E5A12ED2F57E00370CEA /* package.json */,
+				7D92E5A22ED2F57E00370CEA /* README.md */,
+			);
+			path = "raw-body";
+			sourceTree = "<group>";
+		};
+		7D92E5A62ED2F57E00370CEA /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5A42ED2F57E00370CEA /* layer.js */,
+				7D92E5A52ED2F57E00370CEA /* route.js */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		7D92E5AC2ED2F57E00370CEA /* router */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5A62ED2F57E00370CEA /* lib */,
+				7D92E5A72ED2F57E00370CEA /* HISTORY.md */,
+				7D92E5A82ED2F57E00370CEA /* index.js */,
+				7D92E5A92ED2F57E00370CEA /* LICENSE */,
+				7D92E5AA2ED2F57E00370CEA /* package.json */,
+				7D92E5AB2ED2F57E00370CEA /* README.md */,
+			);
+			path = router;
+			sourceTree = "<group>";
+		};
+		7D92E5B42ED2F57E00370CEA /* safer-buffer */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5AD2ED2F57E00370CEA /* dangerous.js */,
+				7D92E5AE2ED2F57E00370CEA /* LICENSE */,
+				7D92E5AF2ED2F57E00370CEA /* package.json */,
+				7D92E5B02ED2F57E00370CEA /* Porting-Buffer.md */,
+				7D92E5B12ED2F57E00370CEA /* Readme.md */,
+				7D92E5B22ED2F57E00370CEA /* safer.js */,
+				7D92E5B32ED2F57E00370CEA /* tests.js */,
+			);
+			path = "safer-buffer";
+			sourceTree = "<group>";
+		};
+		7D92E5BA2ED2F57E00370CEA /* send */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5B52ED2F57E00370CEA /* HISTORY.md */,
+				7D92E5B62ED2F57E00370CEA /* index.js */,
+				7D92E5B72ED2F57E00370CEA /* LICENSE */,
+				7D92E5B82ED2F57E00370CEA /* package.json */,
+				7D92E5B92ED2F57E00370CEA /* README.md */,
+			);
+			path = send;
+			sourceTree = "<group>";
+		};
+		7D92E5C02ED2F57E00370CEA /* serve-static */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5BB2ED2F57E00370CEA /* HISTORY.md */,
+				7D92E5BC2ED2F57E00370CEA /* index.js */,
+				7D92E5BD2ED2F57E00370CEA /* LICENSE */,
+				7D92E5BE2ED2F57E00370CEA /* package.json */,
+				7D92E5BF2ED2F57E00370CEA /* README.md */,
+			);
+			path = "serve-static";
+			sourceTree = "<group>";
+		};
+		7D92E5C22ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5C12ED2F57E00370CEA /* index.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E5C82ED2F57E00370CEA /* setprototypeof */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5C22ED2F57E00370CEA /* test */,
+				7D92E5C32ED2F57E00370CEA /* index.js */,
+				7D92E5C42ED2F57E00370CEA /* index.d.ts */,
+				7D92E5C52ED2F57E00370CEA /* LICENSE */,
+				7D92E5C62ED2F57E00370CEA /* package.json */,
+				7D92E5C72ED2F57E00370CEA /* README.md */,
+			);
+			path = setprototypeof;
+			sourceTree = "<group>";
+		};
+		7D92E5CA2ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5C92ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E5CC2ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5CB2ED2F57E00370CEA /* index.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E5D72ED2F57E00370CEA /* side-channel */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5CA2ED2F57E00370CEA /* .github */,
+				7D92E5CC2ED2F57E00370CEA /* test */,
+				7D92E5CD2ED2F57E00370CEA /* .editorconfig */,
+				7D92E5CE2ED2F57E00370CEA /* .eslintrc */,
+				7D92E5CF2ED2F57E00370CEA /* .nycrc */,
+				7D92E5D02ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E5D12ED2F57E00370CEA /* index.js */,
+				7D92E5D22ED2F57E00370CEA /* index.d.ts */,
+				7D92E5D32ED2F57E00370CEA /* LICENSE */,
+				7D92E5D42ED2F57E00370CEA /* package.json */,
+				7D92E5D52ED2F57E00370CEA /* README.md */,
+				7D92E5D62ED2F57E00370CEA /* tsconfig.json */,
+			);
+			path = "side-channel";
+			sourceTree = "<group>";
+		};
+		7D92E5D92ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5D82ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E5DB2ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5DA2ED2F57E00370CEA /* index.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E5E72ED2F57E00370CEA /* side-channel-list */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5D92ED2F57E00370CEA /* .github */,
+				7D92E5DB2ED2F57E00370CEA /* test */,
+				7D92E5DC2ED2F57E00370CEA /* .editorconfig */,
+				7D92E5DD2ED2F57E00370CEA /* .eslintrc */,
+				7D92E5DE2ED2F57E00370CEA /* .nycrc */,
+				7D92E5DF2ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E5E02ED2F57E00370CEA /* index.js */,
+				7D92E5E12ED2F57E00370CEA /* index.d.ts */,
+				7D92E5E22ED2F57E00370CEA /* LICENSE */,
+				7D92E5E32ED2F57E00370CEA /* list.d.ts */,
+				7D92E5E42ED2F57E00370CEA /* package.json */,
+				7D92E5E52ED2F57E00370CEA /* README.md */,
+				7D92E5E62ED2F57E00370CEA /* tsconfig.json */,
+			);
+			path = "side-channel-list";
+			sourceTree = "<group>";
+		};
+		7D92E5E92ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5E82ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E5EB2ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5EA2ED2F57E00370CEA /* index.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E5F62ED2F57E00370CEA /* side-channel-map */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5E92ED2F57E00370CEA /* .github */,
+				7D92E5EB2ED2F57E00370CEA /* test */,
+				7D92E5EC2ED2F57E00370CEA /* .editorconfig */,
+				7D92E5ED2ED2F57E00370CEA /* .eslintrc */,
+				7D92E5EE2ED2F57E00370CEA /* .nycrc */,
+				7D92E5EF2ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E5F02ED2F57E00370CEA /* index.js */,
+				7D92E5F12ED2F57E00370CEA /* index.d.ts */,
+				7D92E5F22ED2F57E00370CEA /* LICENSE */,
+				7D92E5F32ED2F57E00370CEA /* package.json */,
+				7D92E5F42ED2F57E00370CEA /* README.md */,
+				7D92E5F52ED2F57E00370CEA /* tsconfig.json */,
+			);
+			path = "side-channel-map";
+			sourceTree = "<group>";
+		};
+		7D92E5F82ED2F57E00370CEA /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5F72ED2F57E00370CEA /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		7D92E5FA2ED2F57E00370CEA /* test */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5F92ED2F57E00370CEA /* index.js */,
+			);
+			path = test;
+			sourceTree = "<group>";
+		};
+		7D92E6052ED2F57E00370CEA /* side-channel-weakmap */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E5F82ED2F57E00370CEA /* .github */,
+				7D92E5FA2ED2F57E00370CEA /* test */,
+				7D92E5FB2ED2F57E00370CEA /* .editorconfig */,
+				7D92E5FC2ED2F57E00370CEA /* .eslintrc */,
+				7D92E5FD2ED2F57E00370CEA /* .nycrc */,
+				7D92E5FE2ED2F57E00370CEA /* CHANGELOG.md */,
+				7D92E5FF2ED2F57E00370CEA /* index.js */,
+				7D92E6002ED2F57E00370CEA /* index.d.ts */,
+				7D92E6012ED2F57E00370CEA /* LICENSE */,
+				7D92E6022ED2F57E00370CEA /* package.json */,
+				7D92E6032ED2F57E00370CEA /* README.md */,
+				7D92E6042ED2F57E00370CEA /* tsconfig.json */,
+			);
+			path = "side-channel-weakmap";
+			sourceTree = "<group>";
+		};
+		7D92E60C2ED2F57E00370CEA /* statuses */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E6062ED2F57E00370CEA /* codes.json */,
+				7D92E6072ED2F57E00370CEA /* HISTORY.md */,
+				7D92E6082ED2F57E00370CEA /* index.js */,
+				7D92E6092ED2F57E00370CEA /* LICENSE */,
+				7D92E60A2ED2F57E00370CEA /* package.json */,
+				7D92E60B2ED2F57E00370CEA /* README.md */,
+			);
+			path = statuses;
+			sourceTree = "<group>";
+		};
+		7D92E6122ED2F57E00370CEA /* toidentifier */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E60D2ED2F57E00370CEA /* HISTORY.md */,
+				7D92E60E2ED2F57E00370CEA /* index.js */,
+				7D92E60F2ED2F57E00370CEA /* LICENSE */,
+				7D92E6102ED2F57E00370CEA /* package.json */,
+				7D92E6112ED2F57E00370CEA /* README.md */,
+			);
+			path = toidentifier;
+			sourceTree = "<group>";
+		};
+		7D92E6182ED2F57E00370CEA /* type-is */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E6132ED2F57E00370CEA /* HISTORY.md */,
+				7D92E6142ED2F57E00370CEA /* index.js */,
+				7D92E6152ED2F57E00370CEA /* LICENSE */,
+				7D92E6162ED2F57E00370CEA /* package.json */,
+				7D92E6172ED2F57E00370CEA /* README.md */,
+			);
+			path = "type-is";
+			sourceTree = "<group>";
+		};
+		7D92E61E2ED2F57E00370CEA /* unpipe */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E6192ED2F57E00370CEA /* HISTORY.md */,
+				7D92E61A2ED2F57E00370CEA /* index.js */,
+				7D92E61B2ED2F57E00370CEA /* LICENSE */,
+				7D92E61C2ED2F57E00370CEA /* package.json */,
+				7D92E61D2ED2F57E00370CEA /* README.md */,
+			);
+			path = unpipe;
+			sourceTree = "<group>";
+		};
+		7D92E6242ED2F57E00370CEA /* vary */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E61F2ED2F57E00370CEA /* HISTORY.md */,
+				7D92E6202ED2F57E00370CEA /* index.js */,
+				7D92E6212ED2F57E00370CEA /* LICENSE */,
+				7D92E6222ED2F57E00370CEA /* package.json */,
+				7D92E6232ED2F57E00370CEA /* README.md */,
+			);
+			path = vary;
+			sourceTree = "<group>";
+		};
+		7D92E6292ED2F57E00370CEA /* wrappy */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E6252ED2F57E00370CEA /* LICENSE */,
+				7D92E6262ED2F57E00370CEA /* package.json */,
+				7D92E6272ED2F57E00370CEA /* README.md */,
+				7D92E6282ED2F57E00370CEA /* wrappy.js */,
+			);
+			path = wrappy;
+			sourceTree = "<group>";
+		};
+		7D92E62B2ED2F57E00370CEA /* node_modules */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E3262ED2F57E00370CEA /* accepts */,
+				7D92E3342ED2F57E00370CEA /* body-parser */,
+				7D92E33A2ED2F57E00370CEA /* bytes */,
+				7D92E3522ED2F57E00370CEA /* call-bind-apply-helpers */,
+				7D92E3602ED2F57E00370CEA /* call-bound */,
+				7D92E3662ED2F57E00370CEA /* content-disposition */,
+				7D92E36C2ED2F57E00370CEA /* content-type */,
+				7D92E3722ED2F57E00370CEA /* cookie */,
+				7D92E3782ED2F57E00370CEA /* cookie-signature */,
+				7D92E3802ED2F57E00370CEA /* cors */,
+				7D92E3892ED2F57E00370CEA /* debug */,
+				7D92E3922ED2F57E00370CEA /* depd */,
+				7D92E3A02ED2F57E00370CEA /* dotenv */,
+				7D92E3B22ED2F57E00370CEA /* dunder-proto */,
+				7D92E3B72ED2F57E00370CEA /* ee-first */,
+				7D92E3BC2ED2F57E00370CEA /* encodeurl */,
+				7D92E3CA2ED2F57E00370CEA /* es-define-property */,
+				7D92E3E32ED2F57E00370CEA /* es-errors */,
+				7D92E3F62ED2F57E00370CEA /* es-object-atoms */,
+				7D92E3FB2ED2F57E00370CEA /* escape-html */,
+				7D92E4012ED2F57E00370CEA /* etag */,
+				7D92E40E2ED2F57E00370CEA /* express */,
+				7D92E4142ED2F57E00370CEA /* finalhandler */,
+				7D92E41A2ED2F57E00370CEA /* forwarded */,
+				7D92E4202ED2F57E00370CEA /* fresh */,
+				7D92E42F2ED2F57E00370CEA /* function-bind */,
+				7D92E43B2ED2F57E00370CEA /* get-intrinsic */,
+				7D92E44D2ED2F57E00370CEA /* get-proto */,
+				7D92E45C2ED2F57E00370CEA /* gopd */,
+				7D92E4702ED2F57E00370CEA /* has-symbols */,
+				7D92E47C2ED2F57E00370CEA /* hasown */,
+				7D92E4822ED2F57E00370CEA /* http-errors */,
+				7D92E4AB2ED2F57E00370CEA /* iconv-lite */,
+				7D92E4B12ED2F57E00370CEA /* inherits */,
+				7D92E4B92ED2F57E00370CEA /* ipaddr.js */,
+				7D92E4C02ED2F57E00370CEA /* is-promise */,
+				7D92E4EA2ED2F57E00370CEA /* math-intrinsics */,
+				7D92E4F02ED2F57E00370CEA /* media-typer */,
+				7D92E4F62ED2F57E00370CEA /* merge-descriptors */,
+				7D92E4FD2ED2F57E00370CEA /* mime-db */,
+				7D92E5042ED2F57E00370CEA /* mime-types */,
+				7D92E5092ED2F57E00370CEA /* ms */,
+				7D92E5142ED2F57E00370CEA /* negotiator */,
+				7D92E5192ED2F57E00370CEA /* object-assign */,
+				7D92E5402ED2F57E00370CEA /* object-inspect */,
+				7D92E5462ED2F57E00370CEA /* on-finished */,
+				7D92E54B2ED2F57E00370CEA /* once */,
+				7D92E5512ED2F57E00370CEA /* parseurl */,
+				7D92E5592ED2F57E00370CEA /* path-to-regexp */,
+				7D92E55F2ED2F57E00370CEA /* proxy-addr */,
+				7D92E5762ED2F57E00370CEA /* qs */,
+				7D92E57C2ED2F57E00370CEA /* range-parser */,
+				7D92E5A32ED2F57E00370CEA /* raw-body */,
+				7D92E5AC2ED2F57E00370CEA /* router */,
+				7D92E5B42ED2F57E00370CEA /* safer-buffer */,
+				7D92E5BA2ED2F57E00370CEA /* send */,
+				7D92E5C02ED2F57E00370CEA /* serve-static */,
+				7D92E5C82ED2F57E00370CEA /* setprototypeof */,
+				7D92E5D72ED2F57E00370CEA /* side-channel */,
+				7D92E5E72ED2F57E00370CEA /* side-channel-list */,
+				7D92E5F62ED2F57E00370CEA /* side-channel-map */,
+				7D92E6052ED2F57E00370CEA /* side-channel-weakmap */,
+				7D92E60C2ED2F57E00370CEA /* statuses */,
+				7D92E6122ED2F57E00370CEA /* toidentifier */,
+				7D92E6182ED2F57E00370CEA /* type-is */,
+				7D92E61E2ED2F57E00370CEA /* unpipe */,
+				7D92E6242ED2F57E00370CEA /* vary */,
+				7D92E6292ED2F57E00370CEA /* wrappy */,
+				7D92E62A2ED2F57E00370CEA /* .package-lock.json */,
+			);
+			path = node_modules;
+			sourceTree = "<group>";
+		};
+		7D92E62F2ED2F57E00370CEA /* SWIPEBackend */ = {
+			isa = PBXGroup;
+			children = (
+				7D92E62B2ED2F57E00370CEA /* node_modules */,
+				7D92E62C2ED2F57E00370CEA /* package.json */,
+				7D92E62D2ED2F57E00370CEA /* package-lock.json */,
+				7D92E62E2ED2F57E00370CEA /* server.js */,
+			);
+			path = SWIPEBackend;
+			sourceTree = "<group>";
+		};
+		7DACBD912EC13E7500C35D4C = {
+			isa = PBXGroup;
+			children = (
+				7D92E62F2ED2F57E00370CEA /* SWIPEBackend */,
+				7DACBD9C2EC13E7500C35D4C /* SWIPE */,
+				7DACBDAB2EC13E7700C35D4C /* SWIPETests */,
+				7DACBDB52EC13E7700C35D4C /* SWIPEUITests */,
+				7DACBD9B2EC13E7500C35D4C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7DACBD9B2EC13E7500C35D4C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7DACBD9A2EC13E7500C35D4C /* SWIPE.app */,
+				7DACBDA82EC13E7700C35D4C /* SWIPETests.xctest */,
+				7DACBDB22EC13E7700C35D4C /* SWIPEUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7DACBD992EC13E7500C35D4C /* SWIPE */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7DACBDBC2EC13E7700C35D4C /* Build configuration list for PBXNativeTarget "SWIPE" */;
+			buildPhases = (
+				7DACBD962EC13E7500C35D4C /* Sources */,
+				7DACBD972EC13E7500C35D4C /* Frameworks */,
+				7DACBD982EC13E7500C35D4C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7DACBD9C2EC13E7500C35D4C /* SWIPE */,
+			);
+			name = SWIPE;
+			packageProductDependencies = (
+			);
+			productName = SWIPE;
+			productReference = 7DACBD9A2EC13E7500C35D4C /* SWIPE.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7DACBDA72EC13E7700C35D4C /* SWIPETests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7DACBDBF2EC13E7700C35D4C /* Build configuration list for PBXNativeTarget "SWIPETests" */;
+			buildPhases = (
+				7DACBDA42EC13E7700C35D4C /* Sources */,
+				7DACBDA52EC13E7700C35D4C /* Frameworks */,
+				7DACBDA62EC13E7700C35D4C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7DACBDAA2EC13E7700C35D4C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7DACBDAB2EC13E7700C35D4C /* SWIPETests */,
+			);
+			name = SWIPETests;
+			packageProductDependencies = (
+			);
+			productName = SWIPETests;
+			productReference = 7DACBDA82EC13E7700C35D4C /* SWIPETests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		7DACBDB12EC13E7700C35D4C /* SWIPEUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7DACBDC22EC13E7700C35D4C /* Build configuration list for PBXNativeTarget "SWIPEUITests" */;
+			buildPhases = (
+				7DACBDAE2EC13E7700C35D4C /* Sources */,
+				7DACBDAF2EC13E7700C35D4C /* Frameworks */,
+				7DACBDB02EC13E7700C35D4C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7DACBDB42EC13E7700C35D4C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7DACBDB52EC13E7700C35D4C /* SWIPEUITests */,
+			);
+			name = SWIPEUITests;
+			packageProductDependencies = (
+			);
+			productName = SWIPEUITests;
+			productReference = 7DACBDB22EC13E7700C35D4C /* SWIPEUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7DACBD922EC13E7500C35D4C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					7DACBD992EC13E7500C35D4C = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					7DACBDA72EC13E7700C35D4C = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 7DACBD992EC13E7500C35D4C;
+					};
+					7DACBDB12EC13E7700C35D4C = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 7DACBD992EC13E7500C35D4C;
+					};
+				};
+			};
+			buildConfigurationList = 7DACBD952EC13E7500C35D4C /* Build configuration list for PBXProject "SWIPE" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7DACBD912EC13E7500C35D4C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7DACBD9B2EC13E7500C35D4C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7DACBD992EC13E7500C35D4C /* SWIPE */,
+				7DACBDA72EC13E7700C35D4C /* SWIPETests */,
+				7DACBDB12EC13E7700C35D4C /* SWIPEUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7DACBD982EC13E7500C35D4C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DACBDA62EC13E7700C35D4C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DACBDB02EC13E7700C35D4C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7DACBD962EC13E7500C35D4C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DACBDA42EC13E7700C35D4C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DACBDAE2EC13E7700C35D4C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7DACBDAA2EC13E7700C35D4C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7DACBD992EC13E7500C35D4C /* SWIPE */;
+			targetProxy = 7DACBDA92EC13E7700C35D4C /* PBXContainerItemProxy */;
+		};
+		7DACBDB42EC13E7700C35D4C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7DACBD992EC13E7500C35D4C /* SWIPE */;
+			targetProxy = 7DACBDB32EC13E7700C35D4C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7DACBDBA2EC13E7700C35D4C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7DACBDBB2EC13E7700C35D4C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		7DACBDBD2EC13E7700C35D4C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SWIPE/SWIPE.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L8UGB395TV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SWIPE/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Deletes photos by clearing Bin";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Requires access to photos to swipe and clean camera roll";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Derek.IOS.SWIPE;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.derekni.SWIPE;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		7DACBDBE2EC13E7700C35D4C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SWIPE/SWIPE.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L8UGB395TV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SWIPE/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Deletes photos by clearing Bin";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Requires access to photos to swipe and clean camera roll";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Derek.IOS.SWIPE;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.derekni.SWIPE;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		7DACBDC02EC13E7700C35D4C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Derek.IOS.SWIPETests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SWIPE.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SWIPE";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		7DACBDC12EC13E7700C35D4C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Derek.IOS.SWIPETests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SWIPE.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SWIPE";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		7DACBDC32EC13E7700C35D4C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Derek.IOS.SWIPEUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = SWIPE;
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		7DACBDC42EC13E7700C35D4C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Derek.IOS.SWIPEUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = SWIPE;
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7DACBD952EC13E7500C35D4C /* Build configuration list for PBXProject "SWIPE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7DACBDBA2EC13E7700C35D4C /* Debug */,
+				7DACBDBB2EC13E7700C35D4C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7DACBDBC2EC13E7700C35D4C /* Build configuration list for PBXNativeTarget "SWIPE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7DACBDBD2EC13E7700C35D4C /* Debug */,
+				7DACBDBE2EC13E7700C35D4C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7DACBDBF2EC13E7700C35D4C /* Build configuration list for PBXNativeTarget "SWIPETests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7DACBDC02EC13E7700C35D4C /* Debug */,
+				7DACBDC12EC13E7700C35D4C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7DACBDC22EC13E7700C35D4C /* Build configuration list for PBXNativeTarget "SWIPEUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7DACBDC32EC13E7700C35D4C /* Debug */,
+				7DACBDC42EC13E7700C35D4C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7DACBD922EC13E7500C35D4C /* Project object */;
+}

@@ -1,0 +1,5 @@
+# never commit env vars
+.env
+
+SWIPE/SWIPEBackend/config/swipe-vision-api.json
+SWIPE/SWIPEBackend/config/
